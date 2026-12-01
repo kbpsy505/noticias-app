@@ -84,50 +84,36 @@ function renderFx(data) {
               cell("Dólar venta", crc(d.venta), d.cambioVenta));
   if (fx.euro) grid.append(cell("Euro", crc(fx.euro.colones), null,
     "US$" + fx.euro.dolares.toFixed(4) + (fx.euro.fecha !== d.fecha ? " · " + fday(fx.euro.fecha) : "")));
-  box.append(el("p", "fx-title", "Tipo de cambio de referencia BCCR · " + fday(d.fecha)), grid);
+  const title = d.titulo || (d.fuenteId === "hacienda"
+    ? "Referencia BCCR vía Hacienda"
+    : "Dólar Banco de Costa Rica (ventanilla)");
+  box.append(el("p", "fx-title", title), grid);
   const link = (text, href, cls) => {
     const a = el("a", cls || null, text);
     setHref(a, href); a.target = "_blank"; a.rel = "noopener";
     return a;
   };
   const credit = el("p", "fx-credit");
-  credit.append("Datos: ", link("TipoCambioCR", "https://www.tipocambiocr.net/"));
+  if (d.fuenteId === "hacienda") {
+    credit.append("Datos: ", link("Ministerio de Hacienda", d.fuenteUrl || "https://api.hacienda.go.cr/indicadores/tc"));
+    credit.append(" (respaldo)");
+  } else {
+    credit.append("Datos: ", link("Banco de Costa Rica", d.fuenteUrl || "https://www.bancobcr.com/"));
+  }
   if (fx.euro) credit.append(" · Euro: Hacienda");
   box.append(credit);
-  if (fx.manana && fx.manana.venta) {
-    const m = el("p", "fx-tomorrow");
-    m.append(el("strong", null, "Mañana (" + fday(fx.manana.fecha) + "): "),
-      (fx.manana.compra ? "compra " + crc(fx.manana.compra) + " · " : "") + "venta " + crc(fx.manana.venta));
-    box.append(m);
-  }
   const meta = el("p", "fx-meta");
-  let txt = d.anterior ? "Cambio vs " + fday(d.anterior.fecha) + ". " : "";
-  if (fx.mejorVenta) txt += "Mejor venta en ventanilla: " + fx.mejorVenta.entidad + " " + crc(fx.mejorVenta.venta) + ". ";
-  if (fx.mejorCompra) txt += "Mejor compra: " + fx.mejorCompra.entidad + " " + crc(fx.mejorCompra.compra) + ".";
-  meta.textContent = txt;
-  box.append(meta);
-  if (fx.ventanilla && fx.ventanilla.length) {
-    const det = el("details", "fx-banks");
-    const n = fx.ventanilla.reduce((a, g) => a + g.rows.length, 0);
-    det.append(el("summary", null, "Ver bancos y casas de cambio (" + n + ")"));
-    fx.ventanilla.forEach((g) => {
-      det.append(el("p", "fx-group", g.label));
-      const t = el("table", "fx-table");
-      const hr = el("tr");
-      ["Entidad", "Compra", "Venta"].forEach((h) => hr.append(el("th", null, h)));
-      t.append(hr);
-      g.rows.forEach((r) => {
-        const tr = el("tr");
-        tr.append(el("td", null, r.entidad), el("td", null, crc(r.compra)), el("td", null, crc(r.venta)));
-        t.append(tr);
-      });
-      det.append(t);
-    });
-    box.append(det);
-  }
-  box.append(link("Ver más en TipoCambioCR ↗", "https://www.tipocambiocr.net/", "fx-more"));
+  let txt = "";
+  if (d.anterior) txt += "Cambio vs " + (d.anterior.fecha ? fday(d.anterior.fecha) : "la lectura anterior") + ". ";
+  meta.textContent = txt.trim();
+  if (meta.textContent) box.append(meta);
   const src = el("p", "fx-src");
-  src.append("Referencia oficial del Banco Central de Costa Rica. Consultado " + fmt(fx.consultado) + ".");
+  if (d.fuenteId === "hacienda") {
+    src.append("Referencia oficial del Banco Central de Costa Rica, vía Ministerio de Hacienda. ");
+  } else {
+    src.append("Tasa de ventanilla del Banco de Costa Rica, no es la referencia del Banco Central. ");
+  }
+  if (fx.consultado) src.append("Consultado " + fmt(fx.consultado) + ".");
   box.append(src);
 }
 
@@ -188,7 +174,7 @@ function renderCrypto(list) {
   const pr = el("p", "cx-fprice", usdFmt(c.price));
   const fx = state.data.exchange && state.data.exchange.dolar;
   ft.append(nm, pr);
-  if (fx && fx.venta) ft.append(el("p", "cx-fcrc", "≈ " + crc(c.price * fx.venta).replace(/,\d\d$/, "") + " (venta BCCR)"));
+  if (fx && fx.venta) ft.append(el("p", "cx-fcrc", "≈ " + crc(c.price * fx.venta).replace(/,\d\d$/, "") + (fx.fuenteId === "hacienda" ? " (venta BCCR)" : " (venta BCR)")));
   const chips = el("p", "cx-fchips");
   chips.append(el("span", "cx-chg" + trend(c.change24h), pctFmt(c.change24h) + " 24 h"));
   if (ch7 != null) chips.append(el("span", "cx-chg" + trend(ch7), pctFmt(ch7) + " 7 d"));
