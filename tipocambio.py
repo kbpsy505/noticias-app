@@ -1,89 +1,199 @@
 """Tipo de cambio dólar/colón (y euro) para el encabezado.
 
-Fuentes, sin llave ni registro:
-- TipoCambioCR (https://www.tipocambiocr.net/developers): referencia BCCR compra/venta,
-  ventanilla de bancos, cooperativas y casas de cambio, e historial diario.
-- Ministerio de Hacienda (api.hacienda.go.cr/indicadores/tc): euro en colones y respaldo del dólar.
-Las cifras salen tal cual de esas fuentes; si una falla, se usa la otra o se omite el bloque.
+Fuentes:
+- Dólar (principal): ventanilla del Banco de Costa Rica, leída con un GET
+  de la página pública de BCR Comercial (HTML). No usa cookies, tokens ni
+  credenciales. Si esa página no responde o el HTML cambia, se usa la
+  referencia del Banco Central vía el Ministerio de Hacienda.
+- Euro: API del Ministerio de Hacienda (api.hacienda.go.cr/indicadores/tc).
+Las cifras salen tal cual de esas fuentes; si el dólar falla del todo, se
+omite el bloque y el resto de la actualización sigue igual.
 """
 from __future__ import annotations
 
 import json
+import re
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
 UA = "Mozilla/5.0 (compatible; noticias-app; +https://kbpsy505.github.io/noticias-app/)"
-TCR = "https://www.tipocambiocr.net"
+BCR_URL = (
+    "https://bcrcomercial.bancobcr.com/bcr.comercial.clientes"
+    "/Paginas/Usuario/frmIngresoUsuarios.aspx"
+)
+BCR_CREDIT_URL = "https://www.bancobcr.com/"
 HACIENDA = "https://api.hacienda.go.cr/indicadores/tc"
 CR = timezone(timedelta(hours=-6))
-# Tasas de ventanilla a más de 10 % de la referencia (p. ej. casas con ₡364/₡544) se ocultan:
-# suelen ser tasas de efectivo especial y confunden la comparación.
-OUTLIER = 0.10
-GROUPS = [("bancos-publicos", "Bancos públicos"), ("bancos-privados", "Bancos privados"),
-          ("cooperativas", "Cooperativas"), ("mutuales-de-vivienda", "Mutuales"),
-          ("financieras", "Financieras"), ("casas-de-cambio", "Casas de cambio"),
-          ("puestos-de-bolsa", "Puestos de bolsa")]
+MAX_BODY = 8_000_000
+# Rango plausible del USD/CRC en ventanilla o de referencia (evita basura
+# si el HTML cambia o se lee un captcha). El diferencial de un banco no
+# suele ser enorme respecto de su propia compra.
+MIN_RATE = 250.0
+MAX_RATE = 900.0
+MAX_SPREAD = 80.0
+
+RE_ID_COMPRA = re.compile(
+    r'id=["\']footerCompraDolar["\'][^>]*>([^<]+)', re.I
+)
+RE_ID_VENTA = re.compile(
+    r'id=["\']footerVentaDolar["\'][^>]*>([^<]+)', re.I
+)
+RE_TEXT = re.compile(
+    r"DOLAR\s*Compra\s*¢?\s*([\d.,]+)\s*(?:\||&nbsp;|\s)*Venta\s*¢?\s*([\d.,]+)",
+    re.I,
+)
 
 
-def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+def fetch(url, accept="text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8"):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
     with urllib.request.urlopen(req, timeout=20) as r:
         data = r.read(8_000_001)
-    if len(data) > 8_000_000:
+    if len(data) > MAX_BODY:
         raise ValueError("respuesta demasiado grande")
-    return json.loads(data.decode("utf-8"))
+    return data
 
 
-def build(now):
+def fetch_json(url):
+    return json.loads(fetch(url, accept="application/json").decode("utf-8"))
+
+
+def fetch_text(url):
+    return fetch(url).decode("utf-8", errors="replace")
+
+
+def parse_crc(raw):
+    s = (raw or "").strip()
+    s = s.replace("¢", "").replace("\xa0", "").replace(" ", "")
+    if not s:
+        raise ValueError("monto vacío")
+    if s.count(",") == 1 and s.count(".") == 0:
+        s = s.replace(",", ".")
+    else:
+        s = s.replace(",", "")
+    return float(s)
+
+
+def validate_rates(compra, venta):
+    if not (MIN_RATE <= compra <= MAX_RATE and MIN_RATE <= venta <= MAX_RATE):
+        raise ValueError(f"tasa fuera de rango: compra={compra} venta={venta}")
+    if venta < compra:
+        raise ValueError(f"venta menor que compra: {venta} < {compra}")
+    if (venta - compra) > MAX_SPREAD:
+        raise ValueError(f"diferencial demasiado amplio: {venta - compra}")
+    return compra, venta
+
+
+def parse_bcr(html):
+    """Extrae compra/venta del HTML público de BCR Comercial."""
+    if not html or "Radware Bot Manager Captcha" in html:
+        raise ValueError("no hay tasas del BCR (página vacía o bloqueo)")
+    compra_m = RE_ID_COMPRA.search(html)
+    venta_m = RE_ID_VENTA.search(html)
+    if compra_m and venta_m:
+        compra, venta = parse_crc(compra_m.group(1)), parse_crc(venta_m.group(1))
+    else:
+        text_m = RE_TEXT.search(re.sub(r"<[^>]+>", " ", html))
+        if not text_m:
+            raise ValueError("no se encontraron compra y venta del dólar en el HTML")
+        compra, venta = parse_crc(text_m.group(1)), parse_crc(text_m.group(2))
+    return validate_rates(compra, venta)
+
+
+def _prev_exchange(previous):
+    if not isinstance(previous, dict):
+        return {}
+    ex = previous.get("exchange")
+    if isinstance(ex, dict):
+        return ex
+    if "dolar" in previous:
+        return previous
+    return {}
+
+
+def _attach_history(out, prev_ex):
+    d = out.get("dolar")
+    if not d:
+        return
+    if d.get("fuenteId") == "bcr":
+        out["ultimoBcr"] = {
+            "compra": d["compra"],
+            "venta": d["venta"],
+            "fecha": d.get("fecha"),
+            "consultado": out.get("consultado"),
+        }
+    elif prev_ex.get("ultimoBcr"):
+        out["ultimoBcr"] = prev_ex["ultimoBcr"]
+
+    prev = None
+    if d.get("fuenteId") == "bcr":
+        prev_d = prev_ex.get("dolar") or {}
+        if prev_d.get("fuenteId") == "bcr":
+            prev = prev_d
+        elif prev_ex.get("ultimoBcr"):
+            prev = prev_ex["ultimoBcr"]
+    else:
+        prev_d = prev_ex.get("dolar") or {}
+        if prev_d.get("fuenteId") == d.get("fuenteId"):
+            prev = prev_d
+    if not prev or prev.get("compra") is None or prev.get("venta") is None:
+        return
+    d["anterior"] = {
+        "fecha": prev.get("fecha"),
+        "compra": prev["compra"],
+        "venta": prev["venta"],
+        "consultado": prev.get("consultado"),
+    }
+    d["cambioVenta"] = round(d["venta"] - prev["venta"], 2)
+    d["cambioCompra"] = round(d["compra"] - prev["compra"], 2)
+
+
+def build(now, previous=None):
     out, report = {"pair": "USD/CRC"}, {}
+    cr_today = now.astimezone(CR).strftime("%Y-%m-%d")
     try:
-        full = get(TCR + "/today/full.json")
-        b = full["bccr"]
-        out["dolar"] = {"compra": b["compra"], "venta": b["venta"], "fecha": full["date"],
-                        "fuente": "Banco Central de Costa Rica (vía TipoCambioCR)", "fuenteUrl": TCR + "/"}
-        ref = b["venta"]
-        rows = [r for r in full["rows"] if r["tipoEntidad"] != "bccr"]
-        shown = [r for r in rows if abs(r["venta"] - ref) / ref <= OUTLIER and abs(r["compra"] - ref) / ref <= OUTLIER]
-        out["ventanilla"] = [
-            {"id": g, "label": label, "rows": sorted(
-                ({"entidad": r["entidad"], "compra": r["compra"], "venta": r["venta"]} for r in shown if r["tipoEntidad"] == g),
-                key=lambda r: r["venta"])}
-            for g, label in GROUPS if any(r["tipoEntidad"] == g for r in shown)]
-        if shown:
-            bv = min(shown, key=lambda r: r["venta"])
-            bc = max(shown, key=lambda r: r["compra"])
-            out["mejorVenta"] = {"entidad": bv["entidad"], "venta": bv["venta"]}
-            out["mejorCompra"] = {"entidad": bc["entidad"], "compra": bc["compra"]}
-        out["ventanillaCapturada"] = full.get("capturedAt")
-        # Referencia del próximo día hábil (BCCR la publica ~5:30 p. m.; TipoCambioCR la guarda como bccrPreview).
-        pv = full.get("bccrPreview") or {}
-        pdate = pv.get("date") or pv.get("fecha") or pv.get("effectiveDate")
-        if pv.get("venta") and pdate and pdate > full["date"]:
-            out["manana"] = {"fecha": pdate, "compra": pv.get("compra"), "venta": pv["venta"]}
-        report.update(tipocambiocr="ok", entidades=len(rows), ocultas=len(rows) - len(shown))
-        # Cambio contra el día anterior con dato (historial de TipoCambioCR).
-        since = (now.astimezone(CR) - timedelta(days=10)).strftime("%Y-%m-%d")
-        snaps = [s for s in get(TCR + "/api/snapshots?from=" + since)["snapshots"] if s["date"] < full["date"]]
-        if snaps:
-            prev = max(snaps, key=lambda s: s["date"])
-            out["dolar"]["anterior"] = {"fecha": prev["date"], "compra": prev["bccr_compra"], "venta": prev["bccr_venta"]}
-            out["dolar"]["cambioVenta"] = round(b["venta"] - prev["bccr_venta"], 2)
-            out["dolar"]["cambioCompra"] = round(b["compra"] - prev["bccr_compra"], 2)
+        html = fetch_text(BCR_URL)
+        compra, venta = parse_bcr(html)
+        out["dolar"] = {
+            "compra": compra,
+            "venta": venta,
+            "fecha": cr_today,
+            "fuente": "Banco de Costa Rica (ventanilla)",
+            "fuenteUrl": BCR_CREDIT_URL,
+            "fuenteId": "bcr",
+            "titulo": "Dólar Banco de Costa Rica (ventanilla)",
+        }
+        report["bcr"] = "ok"
     except Exception as exc:  # noqa: BLE001
-        report["tipocambiocr"] = f"{type(exc).__name__}: {exc}"
+        report["bcr"] = f"{type(exc).__name__}: {exc}"
+
     try:
-        h = get(HACIENDA)
+        h = fetch_json(HACIENDA)
         e = h["euro"]
-        out["euro"] = {"colones": e["colones"], "dolares": e["dolares"], "fecha": e["fecha"],
-                       "fuente": "Ministerio de Hacienda", "fuenteUrl": "https://api.hacienda.go.cr/indicadores/tc/euro"}
-        if "dolar" not in out:   # respaldo si TipoCambioCR no responde
+        out["euro"] = {
+            "colones": e["colones"],
+            "dolares": e["dolares"],
+            "fecha": e["fecha"],
+            "fuente": "Ministerio de Hacienda",
+            "fuenteUrl": "https://api.hacienda.go.cr/indicadores/tc/euro",
+        }
+        if "dolar" not in out:
             d = h["dolar"]
-            out["dolar"] = {"compra": d["compra"]["valor"], "venta": d["venta"]["valor"], "fecha": d["venta"]["fecha"],
-                            "fuente": "Banco Central de Costa Rica (vía Hacienda)", "fuenteUrl": HACIENDA}
+            out["dolar"] = {
+                "compra": d["compra"]["valor"],
+                "venta": d["venta"]["valor"],
+                "fecha": d["venta"]["fecha"] or d["compra"]["fecha"],
+                "fuente": "Banco Central de Costa Rica (vía Hacienda)",
+                "fuenteUrl": HACIENDA,
+                "fuenteId": "hacienda",
+                "titulo": "Referencia BCCR vía Hacienda",
+            }
         report["hacienda"] = "ok"
     except Exception as exc:  # noqa: BLE001
         report["hacienda"] = f"{type(exc).__name__}: {exc}"
+
     out["consultado"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    _attach_history(out, _prev_exchange(previous))
+    report["fuente"] = (out.get("dolar") or {}).get("fuenteId")
     return (out if "dolar" in out else None), report
 
 

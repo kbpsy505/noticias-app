@@ -1242,7 +1242,7 @@ def main():
     exchange, exchange_report = None, None
     try:  # tipo de cambio para el encabezado; nunca rompe la actualización
         import tipocambio
-        exchange, exchange_report = tipocambio.build(now)
+        exchange, exchange_report = tipocambio.build(now, previous)
         print("tipo de cambio", exchange_report)
     except Exception as exc:
         print("tipo de cambio FAIL", type(exc).__name__, exc)

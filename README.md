@@ -117,19 +117,19 @@ Historias **sin confirmar** que publican **2 medios distintos** (no llegaron a l
 
 ## Tipo de cambio
 
-`tipocambio.py` agrega al encabezado (visible en todas las pestañas) el tipo de cambio de referencia del BCCR, en cada actualización de 3 horas, y lo guarda en `noticias.json` → `exchange`.
+`tipocambio.py` agrega al encabezado (visible en todas las pestañas) el tipo de cambio del dólar y el euro, en cada actualización de 3 horas, y lo guarda en `noticias.json` → `exchange`.
 
-- **Dólar y ventanilla:** [TipoCambioCR](https://www.tipocambiocr.net/) (API pública sin llave: `/today/full.json` y `/api/snapshots` para el cambio contra el día anterior). Muestra compra/venta, el cambio vs. el día anterior, la referencia de mañana cuando BCCR ya la publicó (`bccrPreview`, después de ~5:30 p. m.), la mejor compra/venta y una tabla plegable de bancos, cooperativas, mutuales, financieras, casas de cambio y puestos de bolsa. Se ocultan tasas a más de 10 % de la referencia.
-- **Euro:** API del Ministerio de Hacienda (`api.hacienda.go.cr/indicadores/tc`), que también sirve de respaldo para el dólar si TipoCambioCR no responde.
-- Crédito: «Datos: TipoCambioCR» bajo las cifras y el botón «Ver más en TipoCambioCR ↗».
-- Si las dos fuentes fallan, el bloque no aparece y el resto de la actualización sigue igual.
+- **Dólar (principal):** ventanilla del [Banco de Costa Rica](https://www.bancobcr.com/), leída con un GET de la página pública de BCR Comercial (HTML, sin cookies ni tokens). Muestra compra y venta, y la flecha contra la lectura BCR anterior guardada en `noticias.json`. No es la referencia del Banco Central. El recuadro se titula «Dólar Banco de Costa Rica (ventanilla)» y muestra la hora en que se consultó.
+- **Dólar (respaldo):** si esa página no responde o el HTML cambia, se usa la referencia del Banco Central vía la API del Ministerio de Hacienda (`api.hacienda.go.cr/indicadores/tc`). El recuadro se titula entonces «Referencia BCCR vía Hacienda».
+- **Euro:** la misma API de Hacienda.
+- Si las dos fuentes del dólar fallan, el bloque no aparece y el resto de la actualización sigue igual.
 
 ## Precios de criptomonedas
 
 `criptoprecios.py` agrega, en cada actualización de 3 horas, los precios de BTC, ETH, SOL, XRP, BNB, DOGE, ADA y USDT, y los guarda en `noticias.json` → `cryptoPrices` (informe en `cryptoPricesReport`). Es la primera sección de la pestaña Criptomonedas, antes de la nota y de las noticias.
 
 - **Fuente:** [CoinGecko](https://www.coingecko.com/es), API pública sin llave (`/api/v3/coins/markets` con `sparkline=true`): una sola llamada por actualización, muy por debajo del límite gratuito. Hasta 3 intentos si responde 429/5xx.
-- **App:** gráfica de 7 días (SVG, sin librerías) de la moneda elegida con precio, equivalente aproximado en colones (venta BCCR), cambio 24 h y 7 d, rango 24 h y capitalización; debajo, lista con mini gráfica, precio y cambio 24 h. Tocar una moneda cambia la gráfica. Verde sube, rojo baja.
+- **App:** gráfica de 7 días (SVG, sin librerías) de la moneda elegida con precio, equivalente aproximado en colones (venta BCR, o BCCR si se usó el respaldo), cambio 24 h y 7 d, rango 24 h y capitalización; debajo, lista con mini gráfica, precio y cambio 24 h. Tocar una moneda cambia la gráfica. Verde sube, rojo baja.
 - Los precios no son en tiempo real: se renuevan con cada actualización y la sección lo dice.
 - Si CoinGecko falla, la sección no aparece y las noticias siguen igual.
 
