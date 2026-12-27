@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T12:24:21Z",
+ "updatedAt": "2026-12-27T12:30:44Z",
  "exchange": {
   "pair": "USD/CRC",
   "dolar": {
@@ -26,12 +26,12 @@
    "fuente": "Ministerio de Hacienda",
    "fuenteUrl": "https://api.hacienda.go.cr/indicadores/tc/euro"
   },
-  "consultado": "2026-12-27T12:24:21Z",
+  "consultado": "2026-12-27T12:30:44Z",
   "ultimoBcr": {
    "compra": 441.0,
    "venta": 455.0,
    "fecha": "2026-12-27",
-   "consultado": "2026-12-27T12:24:21Z"
+   "consultado": "2026-12-27T12:30:44Z"
   }
  },
  "exchangeReport": {
@@ -46,12 +46,12 @@
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "price": 49802.0,
-    "change24h": 1.15,
+    "price": 49665.0,
+    "change24h": 1.0,
     "change7d": 7.9,
     "high24h": 50063,
     "low24h": 49011,
-    "marketCap": 1002226625258,
+    "marketCap": 1000348960324,
     "rank": 1,
     "spark7d": [
      46486.0,
@@ -117,12 +117,12 @@
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ethereum",
-    "price": 1592.0,
+    "price": 1590.0,
     "change24h": 1.23,
     "change7d": 3.33,
     "high24h": 1601.0,
     "low24h": 1567.0,
-    "marketCap": 194769555519,
+    "marketCap": 194672066307,
     "rank": 2,
     "spark7d": [
      1551.0,
@@ -188,12 +188,12 @@
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "price": 60.36,
-    "change24h": 0.71,
+    "price": 60.28,
+    "change24h": 0.68,
     "change7d": 1.59,
     "high24h": 60.63,
     "low24h": 59.47,
-    "marketCap": 36015978087,
+    "marketCap": 35991724377,
     "rank": 7,
     "spark7d": [
      59.85,
@@ -259,12 +259,12 @@
     "id": "ripple",
     "symbol": "XRP",
     "name": "XRP",
-    "price": 0.80542,
-    "change24h": 0.32,
+    "price": 0.80423,
+    "change24h": 0.25,
     "change7d": 3.37,
     "high24h": 0.80925,
     "low24h": 0.79766,
-    "marketCap": 51343060944,
+    "marketCap": 51294023033,
     "rank": 6,
     "spark7d": [
      0.78357,
@@ -330,12 +330,12 @@
     "id": "binancecoin",
     "symbol": "BNB",
     "name": "BNB",
-    "price": 469.3,
+    "price": 468.61,
     "change24h": 0.74,
     "change7d": 4.45,
     "high24h": 470.87,
     "low24h": 463.99,
-    "marketCap": 61716009061,
+    "marketCap": 61658265824,
     "rank": 5,
     "spark7d": [
      451.11,
@@ -401,12 +401,12 @@
     "id": "dogecoin",
     "symbol": "DOGE",
     "name": "Dogecoin",
-    "price": 0.04886,
-    "change24h": -0.64,
+    "price": 0.04875,
+    "change24h": -0.74,
     "change7d": -1.56,
     "high24h": 0.04951,
     "low24h": 0.04825,
-    "marketCap": 7680843008,
+    "marketCap": 7668981172,
     "rank": 14,
     "spark7d": [
      0.05007,
@@ -472,12 +472,12 @@
     "id": "cardano",
     "symbol": "ADA",
     "name": "Cardano",
-    "price": 0.12704,
-    "change24h": -0.02,
+    "price": 0.12687,
+    "change24h": -0.08,
     "change7d": -3.38,
     "high24h": 0.12814,
     "low24h": 0.12579,
-    "marketCap": 4779426304,
+    "marketCap": 4773304520,
     "rank": 19,
     "spark7d": [
      0.13217,
@@ -543,12 +543,12 @@
     "id": "tether",
     "symbol": "USDT",
     "name": "Tether",
-    "price": 0.99945,
+    "price": 0.99943,
     "change24h": 0.02,
     "change7d": -0.01,
     "high24h": 0.99946,
     "low24h": 0.99922,
-    "marketCap": 169833728853,
+    "marketCap": 169830089071,
     "rank": 3,
     "spark7d": [
      0.99945,
@@ -613,8 +613,8 @@
   ],
   "source": "CoinGecko",
   "sourceUrl": "https://www.coingecko.com/es",
-  "updatedAt": "2026-12-27T12:26:48.000Z",
-  "fetchedAt": "2026-12-27T12:24:21Z"
+  "updatedAt": "2026-12-27T12:32:58.000Z",
+  "fetchedAt": "2026-12-27T12:30:44Z"
  },
  "cryptoPricesReport": {
   "coingecko": "ok",
@@ -946,8 +946,8 @@
        "provider": "DraftKings",
        "details": "LAC -4.5",
        "ml": {
-        "away": -210,
-        "home": 175
+        "away": -216,
+        "home": 180
        },
        "spread": {
         "name": "Spread",
@@ -966,7 +966,7 @@
         "under": -114
        },
        "fav": "away",
-       "favProb": 65
+       "favProb": 66
       }
      },
      {
@@ -7415,7 +7415,7 @@
   "default": "nfl",
   "source": "ESPN",
   "sourceUrl": "https://www.espn.com/",
-  "fetchedAt": "2026-12-27T12:24:21Z",
+  "fetchedAt": "2026-12-27T12:30:44Z",
   "oddsCount": 53
  },
  "sportsReport": {
@@ -7439,11 +7439,11 @@
  "stats": {
   "feedsOk": 119,
   "feedsFailed": 14,
-  "itemsGathered": 1595,
-  "clusters": 1304,
-  "consensusStories": 77,
+  "itemsGathered": 1607,
+  "clusters": 1311,
+  "consensusStories": 78,
   "perCategory": {
-   "sucesos": 25,
+   "sucesos": 26,
    "politica": 14,
    "finanzas": 2,
    "cripto": 2,
@@ -7451,15 +7451,15 @@
    "ciencias": 2,
    "guerras": 19,
    "costarica": 8,
-   "centroamerica": 2,
+   "centroamerica": 3,
    "latam": 14,
    "sudamerica": 4,
-   "europa": 14,
+   "europa": 15,
    "asia": 23,
    "africa": 7,
    "oceania": 1,
    "posibles": 60,
-   "buenas": 18
+   "buenas": 17
   }
  },
  "sourcesUsed": [
@@ -7555,45 +7555,8 @@
      "cr": false,
      "id": "buenas-1",
      "lastArticle": "2026-12-27T10:00:48Z",
-     "fresh": "nuevo",
-     "firstShown": "2026-12-27T12:24:21Z",
-     "stale": false
-    },
-    {
-     "headline": "El santuario de un pueblo de Teruel que está en la Lista Roja del patrimonio: más de 200 voluntarios han reunido 25.000 euros para salvarlo",
-     "headlineLang": "es",
-     "headlineEs": "El santuario de un pueblo de Teruel que está en la Lista Roja del patrimonio: más de 200 voluntarios han reunido 25.000 euros para salvarlo",
-     "headlineEn": null,
-     "summaryEs": "La iniciativa está impulsada por el Ayuntamiento de Fórnoles, el proyecto de divulgación Planes en el Matarraña, los vecinos y la asociación Hispania Nostra, que canaliza las donaciones a través de su plataforma de micromecenazgo",
-     "summaryEsSource": "El Confidencial",
-     "summaryEn": null,
-     "summaryEnSource": null,
-     "subtopic": "acciones",
-     "subtopicLabel": "Buenas acciones",
-     "outlets": 1,
-     "outletNames": [
-      "El Confidencial"
-     ],
-     "languages": [
-      "es"
-     ],
-     "firstSeen": "2026-12-27T09:03:00Z",
-     "lastSeen": "2026-12-27T09:03:00Z",
-     "sources": [
-      {
-       "source": "El Confidencial",
-       "lang": "es",
-       "title": "El santuario de un pueblo de Teruel que está en la Lista Roja del patrimonio: más de 200 voluntarios han reunido 25.000 euros para salvarlo",
-       "url": "https://www.elconfidencial.com/espana/aragon/2026-12-27/santuario-fornoles-teruel-lista-roja-patrimonio-voluntarios-salvar-1qrt-1tna_4494181/",
-       "publishedAt": "2026-12-27T09:03:00Z"
-      }
-     ],
-     "alsoOnReddit": [],
-     "cr": false,
-     "id": "buenas-2",
-     "lastArticle": "2026-12-27T09:03:00Z",
      "fresh": "sigue",
-     "firstShown": "2026-12-27T09:17:56Z",
+     "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
     {
@@ -7627,7 +7590,7 @@
      ],
      "alsoOnReddit": [],
      "cr": true,
-     "id": "buenas-3",
+     "id": "buenas-2",
      "lastArticle": "2026-12-27T01:11:18Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T03:25:30Z",
@@ -7664,7 +7627,7 @@
      ],
      "alsoOnReddit": [],
      "cr": false,
-     "id": "buenas-4",
+     "id": "buenas-3",
      "lastArticle": "2026-12-26T21:27:51Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T00:23:24Z",
@@ -7701,7 +7664,7 @@
      ],
      "alsoOnReddit": [],
      "cr": false,
-     "id": "buenas-5",
+     "id": "buenas-4",
      "lastArticle": "2026-12-26T12:06:22Z",
      "fresh": "sigue",
      "firstShown": "2026-12-26T21:17:20Z",
@@ -7738,7 +7701,7 @@
      ],
      "alsoOnReddit": [],
      "cr": false,
-     "id": "buenas-6",
+     "id": "buenas-5",
      "lastArticle": "2026-12-26T04:30:00Z",
      "fresh": "sigue",
      "firstShown": "2026-12-26T06:23:21Z",
@@ -7783,7 +7746,7 @@
      ],
      "alsoOnReddit": [],
      "cr": true,
-     "id": "buenas-9",
+     "id": "buenas-8",
      "lastArticle": "2026-12-25T15:10:02Z",
      "fresh": "sigue",
      "firstShown": "2026-12-25T21:18:28Z",
@@ -7820,7 +7783,7 @@
      ],
      "alsoOnReddit": [],
      "cr": false,
-     "id": "buenas-7",
+     "id": "buenas-6",
      "lastArticle": "2026-12-25T20:46:59Z",
      "fresh": "sigue",
      "firstShown": "2026-12-25T21:18:28Z",
@@ -7857,7 +7820,7 @@
      ],
      "alsoOnReddit": [],
      "cr": false,
-     "id": "buenas-8",
+     "id": "buenas-7",
      "lastArticle": "2026-12-25T16:30:16Z",
      "fresh": "sigue",
      "firstShown": "2026-12-25T18:12:56Z",
@@ -7894,7 +7857,7 @@
      ],
      "alsoOnReddit": [],
      "cr": false,
-     "id": "buenas-10",
+     "id": "buenas-9",
      "lastArticle": "2026-12-25T13:30:37Z",
      "fresh": "sigue",
      "firstShown": "2026-12-25T15:22:03Z",
@@ -7931,7 +7894,7 @@
      ],
      "alsoOnReddit": [],
      "cr": false,
-     "id": "buenas-11",
+     "id": "buenas-10",
      "lastArticle": "2026-12-25T13:00:53Z",
      "fresh": "sigue",
      "firstShown": "2026-12-25T15:22:03Z",
@@ -7968,7 +7931,7 @@
      ],
      "alsoOnReddit": [],
      "cr": false,
-     "id": "buenas-12",
+     "id": "buenas-11",
      "lastArticle": "2026-12-25T09:22:07Z",
      "fresh": "sigue",
      "firstShown": "2026-12-26T03:22:40Z",
@@ -8005,7 +7968,7 @@
      ],
      "alsoOnReddit": [],
      "cr": false,
-     "id": "buenas-13",
+     "id": "buenas-12",
      "lastArticle": "2026-12-25T04:37:44Z",
      "fresh": "sigue",
      "firstShown": "2026-12-25T06:15:58Z",
@@ -8042,7 +8005,7 @@
      ],
      "alsoOnReddit": [],
      "cr": false,
-     "id": "buenas-14",
+     "id": "buenas-13",
      "lastArticle": "2026-12-24T21:12:24Z",
      "fresh": "sigue",
      "firstShown": "2026-12-24T21:16:36Z",
@@ -8079,7 +8042,7 @@
      ],
      "alsoOnReddit": [],
      "cr": true,
-     "id": "buenas-15",
+     "id": "buenas-14",
      "lastArticle": "2026-12-24T18:08:23Z",
      "fresh": "sigue",
      "firstShown": "2026-12-26T17:13:53Z",
@@ -8116,7 +8079,7 @@
      ],
      "alsoOnReddit": [],
      "cr": true,
-     "id": "buenas-16",
+     "id": "buenas-15",
      "lastArticle": "2026-12-24T17:56:24Z",
      "fresh": "sigue",
      "firstShown": "2026-12-26T12:21:46Z",
@@ -8153,7 +8116,7 @@
      ],
      "alsoOnReddit": [],
      "cr": false,
-     "id": "buenas-17",
+     "id": "buenas-16",
      "lastArticle": "2026-12-24T15:00:26Z",
      "fresh": "sigue",
      "firstShown": "2026-12-24T15:23:25Z",
@@ -8190,7 +8153,7 @@
      ],
      "alsoOnReddit": [],
      "cr": false,
-     "id": "buenas-18",
+     "id": "buenas-17",
      "lastArticle": "2026-12-24T14:33:38Z",
      "fresh": "sigue",
      "firstShown": "2026-12-24T15:23:25Z",
@@ -8934,7 +8897,7 @@
      "extraOutlets": 0,
      "id": "cripto-2",
      "lastArticle": "2026-12-27T12:04:40Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -8965,7 +8928,7 @@
       "en"
      ],
      "firstSeen": "2026-12-25T12:57:50Z",
-     "lastSeen": "2026-12-26T23:24:42Z",
+     "lastSeen": "2026-12-27T04:15:00Z",
      "sources": [
       {
        "source": "CoinGape",
@@ -8987,13 +8950,6 @@
        "title": "Coinbase confirms exploit on Christmas, says user funds safe",
        "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
        "publishedAt": "2026-12-25T13:31:41Z"
-      },
-      {
-       "source": "Yahoo Finanzas",
-       "lang": "en",
-       "title": "Coinbase confirms exploit",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcDFyU3FSMFVpZW9wV1ZxZXl4RVNCamJZSEx4UmV4TUVXcUpqWFZKT2gzcnlKS0o5MXJPZm1wOXNuWnJYQ2d5WFFySjBhUnczTW1BU1YxOUVRemRYY21vQVNDcWdjZnV6ZktWUDZhdEZSLUJnZGk4ZTliRDVONGpvc0dMNFh0RW9wTGdGQUpUajBXWmUx?oc=5",
-       "publishedAt": "2026-12-25T17:38:39Z"
       },
       {
        "source": "Cryptonews",
@@ -9050,11 +9006,18 @@
        "title": "Coinbase says hackers exploited bug to steal corporate cash",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5",
        "publishedAt": "2026-12-26T23:24:42Z"
+      },
+      {
+       "source": "Yahoo Finanzas",
+       "lang": "en",
+       "title": "Hackers exploit Coinbase platform bug to steal 'small amount' of corporate cash, exchange says",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFdsblVsbXBVenpEVEZVbDhaN2FTODJSUUZKUlRmOXo4eW1RQngzTl8tNHF1XzZZQUN4Z3lyeHNOUXdpLVZILURjQ3RRcWE1OUxlSEVmWm5NRFhUTFFrNmlhcmNCeTVGYmZiYXBXbElOczUzMk81bklDUTVIVGk1cUxCVzJMSldqX0VXd1pQakEyRWhvSnBxS2o1N0ktRDVOa2VYcg?oc=5",
+       "publishedAt": "2026-12-27T04:15:00Z"
       }
      ],
      "extraOutlets": 2,
      "id": "cripto-1",
-     "lastArticle": "2026-12-26T23:24:42Z",
+     "lastArticle": "2026-12-27T04:15:00Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T00:23:24Z",
      "stale": false,
@@ -9077,15 +9040,15 @@
    "minOutlets": 3,
    "stories": [
     {
-     "headline": "Serbia celebra elecciones presidenciales tras la explosión en Baric y en medio de la ola de cambio",
-     "headlineLang": "es",
-     "headlineEs": "Serbia celebra elecciones presidenciales tras la explosión en Baric y en medio de la ola de cambio",
+     "headline": "Serbians vote in presidential election overshadowed by a deadly factory blast",
+     "headlineLang": "en",
+     "headlineEs": null,
      "headlineEn": "Serbians vote in presidential election overshadowed by a deadly factory blast",
-     "summaryEs": "El partido del presidente saliente Aleksandar Vučić se ha retirado de la carrera, denunciando \"terror revolucionario\" ante una ola de detenciones e investigaciones por corrupción.",
-     "summaryEsSource": "Euronews Español",
+     "summaryEs": null,
+     "summaryEsSource": null,
      "summaryEn": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. But the campaigning for the presidential race has been discreet since the deadly blasts on 12 December in the town of Baric.",
      "summaryEnSource": "RFI",
-     "outlets": 13,
+     "outlets": 12,
      "outletNames": [
       "Al Jazeera",
       "Bloomberg",
@@ -9093,7 +9056,6 @@
       "Euronews",
       "Financial Times",
       "France 24",
-      "La Tercera (Chile)",
       "Le Monde",
       "NPR",
       "RFI",
@@ -9102,11 +9064,10 @@
       "The Irish Times"
      ],
      "languages": [
-      "en",
-      "es"
+      "en"
      ],
      "firstSeen": "2026-12-26T09:34:27Z",
-     "lastSeen": "2026-12-27T11:45:03Z",
+     "lastSeen": "2026-12-27T11:44:46Z",
      "sources": [
       {
        "source": "France 24",
@@ -9114,27 +9075,6 @@
        "title": "Vucic's SNS boycotting presidential vote",
        "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
        "publishedAt": "2026-12-26T09:34:27Z"
-      },
-      {
-       "source": "Euronews",
-       "lang": "en",
-       "title": "Serbia holds presidential elections after factory blast and political shift",
-       "url": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift",
-       "publishedAt": "2026-12-26T11:37:33Z"
-      },
-      {
-       "source": "Euronews Español",
-       "lang": "es",
-       "title": "Serbia celebra elecciones presidenciales tras la explosión en Baric y en medio de la ola de cambio",
-       "url": "https://es.euronews.com/2026/12/26/serbia-celebra-elecciones-presidenciales-tras-la-explosion-en-baric-y-en-medio-de-la-ola-d",
-       "publishedAt": "2026-12-26T15:18:43Z"
-      },
-      {
-       "source": "RFI Español",
-       "lang": "es",
-       "title": "Serbia elige presidente tras la mortífera explosión y ola de cambio en las legislativas",
-       "url": "https://www.rfi.fr/es/europa/20261226-serbia-elige-presidente-tras-la-mort%C3%ADfera-explosi%C3%B3n-y-ola-de-cambio-en-las-legislativas",
-       "publishedAt": "2026-12-26T15:44:13Z"
       },
       {
        "source": "France 24",
@@ -9233,13 +9173,6 @@
        "title": "Serbs vote for president to succeed Vučić in new political era",
        "url": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda",
        "publishedAt": "2026-12-27T11:44:46Z"
-      },
-      {
-       "source": "La Tercera (Chile)",
-       "lang": "es",
-       "title": "Serbia celebra elecciones presidenciales marcadas por el movimiento estudiantil y la reciente tragedia en Baric",
-       "url": "https://www.latercera.com/mundo/noticia/serbia-celebra-elecciones-presidenciales-marcadas-por-el-movimiento-estudiantil-y-la-reciente-tragedia-en-baric/",
-       "publishedAt": "2026-12-27T11:45:03Z"
       }
      ],
      "id": "politica-1",
@@ -9249,15 +9182,97 @@
        "label": "Europa"
       }
      ],
-     "lastArticle": "2026-12-27T11:45:03Z",
+     "lastArticle": "2026-12-27T11:44:46Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T03:25:30Z",
      "stale": false,
      "narrKind": "extracto",
-     "narrEs": "Según La Tercera (Chile), el académico Radomir Saicić lidera la candidatura del movimiento estudiantil tras la caída del Gobierno de Aleksandar Vucić. RFI Español informa: Serbia celebra este domingo elecciones a la presidencia, bajo sombra de la reciente explosión devastadora en una fábrica de armamento, que conmocionó al país y paralizó prácticamente la campaña electoral y luego de los comicios parlamentarios de octubre que dieron la mayoría al movimiento liderado por los estudiantes. Según Euronews Español, el partido del presidente saliente Aleksandar Vučić se ha retirado de la carrera, denunciando \"terror revolucionario\" ante una ola de detenciones e investigaciones por corrupción.",
-     "narrNEs": 3,
      "narrEn": "According to France 24, polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. According to Al Jazeera, student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning. According to Le Monde, two months after its historic victory in the parliamentary elections, the student movement, with Professor Radomir Saicic as its candidate, heads into Sunday's election as the clear favorite. According to Euronews, the vote comes two weeks after a deadly blast at an explosives factory killed at least 20 people and injured more than 1,700 others.",
      "narrNEn": 4
+    },
+    {
+     "headline": "Feijóo pide a los partidos que no irán a consultas con el Rey que “reconsideren” su plante",
+     "headlineLang": "es",
+     "headlineEs": "Feijóo pide a los partidos que no irán a consultas con el Rey que “reconsideren” su plante",
+     "headlineEn": null,
+     "summaryEs": "El líder del PP califica de “mala educación” la ausencia de cinco formaciones, una práctica habitual entre los partidos independentistas y republicanos",
+     "summaryEsSource": "La Vanguardia",
+     "summaryEn": null,
+     "summaryEnSource": null,
+     "outlets": 7,
+     "outletNames": [
+      "20minutos",
+      "ABC",
+      "El Confidencial",
+      "El Mundo",
+      "Europa Press",
+      "La Vanguardia",
+      "elDiario.es"
+     ],
+     "languages": [
+      "es"
+     ],
+     "firstSeen": "2026-12-27T10:11:58Z",
+     "lastSeen": "2026-12-27T12:21:56Z",
+     "sources": [
+      {
+       "source": "Europa Press",
+       "lang": "es",
+       "title": "Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
+       "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-formaciones-no-iran-ronda-rey-reconsideren-no-hay-epica-desconsideracion-20261227111158.html",
+       "publishedAt": "2026-12-27T10:11:58Z"
+      },
+      {
+       "source": "La Vanguardia",
+       "lang": "es",
+       "title": "Feijóo pide a los partidos que no irán a consultas con el Rey que “reconsideren” su plante",
+       "url": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
+       "publishedAt": "2026-12-27T10:32:17Z"
+      },
+      {
+       "source": "El Confidencial",
+       "lang": "es",
+       "title": "Feijóo tacha de \"mala educación\" el plantón de los independentistas al rey a un día de que comience la ronda de consultas",
+       "url": "https://www.elconfidencial.com/espana/2026-12-27/cayetana-alvarez-de-toledo-mesa-del-congreso-presidenta_4494428/",
+       "publishedAt": "2026-12-27T10:41:00Z"
+      },
+      {
+       "source": "20minutos",
+       "lang": "es",
+       "title": "Feijóo pide a los partidos que no irán a la ronda del Rey que rectifiquen: \"No pueden disfrazar de rebeldía lo que es mala educación\"",
+       "url": "https://www.20minutos.es/nacional/feijoo-pide-rectificar-los-partidos-que-no-iran-ronda-rey-no-pueden-disfrazar-rebeldia-que-es-mala-educacion_7078022_0.html",
+       "publishedAt": "2026-12-27T10:49:44Z"
+      },
+      {
+       "source": "El Mundo",
+       "lang": "es",
+       "title": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
+       "url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html",
+       "publishedAt": "2026-12-27T11:06:39Z"
+      },
+      {
+       "source": "ABC",
+       "lang": "es",
+       "title": "Feijóo insta a los grupos nacionalistas que se replanteen el plantón al Rey: «En realidad es mala educación»",
+       "url": "https://www.abc.es/espana/feijoo-insta-grupos-nacionalistas-replanteen-planton-rey-20261227130005-nt.html",
+       "publishedAt": "2026-12-27T12:17:45Z"
+      },
+      {
+       "source": "elDiario.es",
+       "lang": "es",
+       "title": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
+       "url": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
+       "publishedAt": "2026-12-27T12:21:56Z"
+      }
+     ],
+     "id": "politica-3",
+     "lastArticle": "2026-12-27T12:21:56Z",
+     "fresh": "sigue",
+     "firstShown": "2026-12-27T12:24:21Z",
+     "stale": false,
+     "narrKind": "extracto",
+     "narrEs": "Según ABC, el líder del Partido Popular Alberto Núñez Feijóo ha pedido que «reconsideren su posición» a todos los grupos parlamentarios que no piensan asistir a la ronda de contactos iniciada por el Rey Felipe VI. 20minutos informa: Adelante Andalucía, EH Bildu, ERC, Junts y BNG han anunciado que no acudirán a las consultas del monarca previas a la investidura.",
+     "narrNEs": 2
     },
     {
      "headline": "La RD del Congo rebasa la barrera de los 7.000 muertos por el brote de ébola",
@@ -9382,80 +9397,83 @@
      "narrNEn": 4
     },
     {
-     "headline": "Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
-     "headlineLang": "es",
-     "headlineEs": "Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
-     "headlineEn": null,
-     "summaryEs": "El presidente del PP, Alberto Núñez Feijóo, ha pedido a los grupos parlamentarios que han comunicado que no asistirán a la ronda de contactos iniciada por el Rey que \"reconsideren su posición\", y ha defendido que \"es compatible la discrepancia ideológica con el respeto\".",
-     "summaryEsSource": "Europa Press",
-     "summaryEn": null,
-     "summaryEnSource": null,
+     "headline": "Why have US lawmakers warned Trump over attacking Cuba?",
+     "headlineLang": "en",
+     "headlineEs": null,
+     "headlineEn": "Why have US lawmakers warned Trump over attacking Cuba?",
+     "summaryEs": null,
+     "summaryEsSource": null,
+     "summaryEn": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+     "summaryEnSource": "Al Jazeera",
      "outlets": 6,
      "outletNames": [
-      "20minutos",
-      "ABC",
-      "El Confidencial",
-      "El Mundo",
-      "Europa Press",
-      "La Vanguardia"
+      "Al Jazeera",
+      "CBS News",
+      "NBC News",
+      "The Guardian",
+      "The Irish Times",
+      "USA Today"
      ],
      "languages": [
-      "es"
+      "en"
      ],
-     "firstSeen": "2026-12-27T10:11:58Z",
-     "lastSeen": "2026-12-27T12:10:19Z",
+     "firstSeen": "2026-12-26T19:41:00Z",
+     "lastSeen": "2026-12-27T12:13:07Z",
      "sources": [
       {
-       "source": "Europa Press",
-       "lang": "es",
-       "title": "Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
-       "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-formaciones-no-iran-ronda-rey-reconsideren-no-hay-epica-desconsideracion-20261227111158.html",
-       "publishedAt": "2026-12-27T10:11:58Z"
+       "source": "USA Today",
+       "lang": "en",
+       "title": "Lawmakers warn against military action in Cuba",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkpJeVBGa1VGeWF2VkNMNksxeUFJMkppZnZSY2pRWFVEUlgyVjJKLVZNX3RJSHltRWdKdWoyemVEMHNOanZXOTlDcGdVSEVGWmJIRDdmMkpVbjVDVGw1WlB4TVhNdV9nQkw3bFgyYUtFWXRkY2ZOcEdhS3VlelpJSlpOVXhaa0szUjB6bGZmcWM1eS1VOU4ydzRQRmFkX1VfNmdJYkhn?oc=5",
+       "publishedAt": "2026-12-26T19:41:00Z"
       },
       {
-       "source": "La Vanguardia",
-       "lang": "es",
-       "title": "Feijóo pide a los partidos que no irán a consultas con el Rey que “reconsideren” su plante",
-       "url": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
-       "publishedAt": "2026-12-27T10:32:17Z"
+       "source": "The Guardian",
+       "lang": "en",
+       "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+       "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+       "publishedAt": "2026-12-26T22:47:40Z"
       },
       {
-       "source": "El Confidencial",
-       "lang": "es",
-       "title": "Feijóo tacha de \"mala educación\" el plantón de los independentistas al Rey a un día de que comiencen la ronda de consultas",
-       "url": "https://www.elconfidencial.com/espana/2026-12-27/cayetana-alvarez-de-toledo-mesa-del-congreso-presidenta_4494428/",
-       "publishedAt": "2026-12-27T10:41:00Z"
+       "source": "CBS News",
+       "lang": "en",
+       "title": "U.S. lawmakers warn Trump against military action in Cuba",
+       "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+       "publishedAt": "2026-12-27T03:04:37Z"
       },
       {
-       "source": "20minutos",
-       "lang": "es",
-       "title": "Feijóo pide a los partidos que no irán a la ronda del Rey que rectifiquen: \"No pueden disfrazar de rebeldía lo que es mala educación\"",
-       "url": "https://www.20minutos.es/nacional/feijoo-pide-rectificar-los-partidos-que-no-iran-ronda-rey-no-pueden-disfrazar-rebeldia-que-es-mala-educacion_7078022_0.html",
-       "publishedAt": "2026-12-27T10:49:44Z"
+       "source": "The Irish Times",
+       "lang": "en",
+       "title": "Backlash from US lawmakers after Trump hints at imminent attack on Cuba",
+       "url": "https://www.irishtimes.com/world/us/2026/12/27/backlash-from-us-lawmakers-after-trump-hints-at-imminent-attack-on-cuba/",
+       "publishedAt": "2026-12-27T09:39:41Z"
       },
       {
-       "source": "El Mundo",
-       "lang": "es",
-       "title": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
-       "url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html",
-       "publishedAt": "2026-12-27T11:06:39Z"
+       "source": "NBC News",
+       "lang": "en",
+       "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+       "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+       "publishedAt": "2026-12-27T10:23:45Z"
       },
       {
-       "source": "ABC",
-       "lang": "es",
-       "title": "Feijóo insta a los grupos nacionalistas que se replanteen el plantón al Rey: «En realidad es mala educación»",
-       "url": "https://www.abc.es/espana/feijoo-insta-grupos-nacionalistas-replanteen-planton-rey-20261227130005-nt.html",
-       "publishedAt": "2026-12-27T12:10:19Z"
+       "source": "Al Jazeera",
+       "lang": "en",
+       "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+       "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+       "publishedAt": "2026-12-27T12:13:07Z"
       }
      ],
-     "id": "politica-3",
-     "lastArticle": "2026-12-27T12:10:19Z",
-     "fresh": "nuevo",
-     "firstShown": "2026-12-27T12:24:21Z",
-     "stale": false,
-     "narrKind": "extracto",
-     "narrEs": "Según Europa Press, el presidente del PP, Alberto Núñez Feijóo, ha pedido a los grupos parlamentarios que han comunicado que no asistirán a la ronda de contactos iniciada por el Rey que \"reconsideren su posición\", y ha defendido que \"es compatible la discrepancia ideológica con el respeto\". El Confidencial informa: ERC, Junts, EH Bildu, BNG y Adelante Andalucía declinan acudir a la Zarzuela.",
-     "narrNEs": 2
+     "id": "politica-4",
+     "chips": [
+      {
+       "id": "latam",
+       "label": "Latinoamérica"
+      }
+     ],
+     "lastArticle": "2026-12-27T12:13:07Z",
+     "fresh": "sigue",
+     "firstShown": "2026-12-26T21:17:20Z",
+     "stale": false
     },
     {
      "headline": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
@@ -9531,9 +9549,9 @@
        "publishedAt": "2026-12-27T11:47:13Z"
       }
      ],
-     "id": "politica-4",
+     "id": "politica-5",
      "lastArticle": "2026-12-27T11:47:13Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -9591,9 +9609,9 @@
        "publishedAt": "2026-12-27T12:19:38Z"
       }
      ],
-     "id": "politica-7",
+     "id": "politica-8",
      "lastArticle": "2026-12-27T12:19:38Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -9678,7 +9696,7 @@
        "publishedAt": "2026-12-27T08:19:13Z"
       }
      ],
-     "id": "politica-5",
+     "id": "politica-6",
      "chips": [
       {
        "id": "latam",
@@ -9692,55 +9710,6 @@
      "narrKind": "extracto",
      "narrEn": "The Citizen (Sudáfrica) reports: US President Donald Trump warned that he would decide within the 'next couple of weeks' whether to launch military operations against Cuba. Le Monde reports: Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, as tensions rise over President Donald Trump's warnings of possible military action and a reported buildup of American aircraft in Florida. According to DW, tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation. According to Hindustan Times, at least 22 US refuelling aircraft have moved to Florida, alongside search-and-rescue planes and a naval vessel near Cuba.",
      "narrNEn": 4
-    },
-    {
-     "headline": "Lawmakers warn against military action in Cuba",
-     "headlineLang": "en",
-     "headlineEs": null,
-     "headlineEn": "Lawmakers warn against military action in Cuba",
-     "summaryEs": null,
-     "summaryEsSource": null,
-     "summaryEn": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
-     "summaryEnSource": "CBS News",
-     "outlets": 3,
-     "outletNames": [
-      "CBS News",
-      "NBC News",
-      "USA Today"
-     ],
-     "languages": [
-      "en"
-     ],
-     "firstSeen": "2026-12-26T19:41:00Z",
-     "lastSeen": "2026-12-27T10:23:45Z",
-     "sources": [
-      {
-       "source": "USA Today",
-       "lang": "en",
-       "title": "Lawmakers warn against military action in Cuba",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkpJeVBGa1VGeWF2VkNMNksxeUFJMkppZnZSY2pRWFVEUlgyVjJKLVZNX3RJSHltRWdKdWoyemVEMHNOanZXOTlDcGdVSEVGWmJIRDdmMkpVbjVDVGw1WlB4TVhNdV9nQkw3bFgyYUtFWXRkY2ZOcEdhS3VlelpJSlpOVXhaa0szUjB6bGZmcWM1eS1VOU4ydzRQRmFkX1VfNmdJYkhn?oc=5",
-       "publishedAt": "2026-12-26T19:41:00Z"
-      },
-      {
-       "source": "CBS News",
-       "lang": "en",
-       "title": "U.S. lawmakers warn Trump against military action in Cuba",
-       "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-       "publishedAt": "2026-12-27T03:04:37Z"
-      },
-      {
-       "source": "NBC News",
-       "lang": "en",
-       "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-       "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
-       "publishedAt": "2026-12-27T10:23:45Z"
-      }
-     ],
-     "id": "politica-8",
-     "lastArticle": "2026-12-27T10:23:45Z",
-     "fresh": "sigue",
-     "firstShown": "2026-12-26T21:17:20Z",
-     "stale": false
     },
     {
      "headline": "Israel's latest anti-government protest turns violent as new leader warns against incitement",
@@ -9801,7 +9770,7 @@
        "publishedAt": "2026-12-27T04:25:20Z"
       }
      ],
-     "id": "politica-6",
+     "id": "politica-7",
      "chips": [
       {
        "id": "asia",
@@ -10397,6 +10366,302 @@
    "minOutlets": 3,
    "stories": [
     {
+     "headline": "Hezbollah says top commander killed in Israeli strike near Beirut",
+     "headlineLang": "en",
+     "headlineEs": null,
+     "headlineEn": "Hezbollah says top commander killed in Israeli strike near Beirut",
+     "summaryEs": null,
+     "summaryEsSource": null,
+     "summaryEn": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the closest to the capital, Beirut, since…",
+     "summaryEnSource": "The Guardian",
+     "outlets": 19,
+     "outletNames": [
+      "Al Jazeera",
+      "Al-Monitor",
+      "Axios",
+      "BBC",
+      "CBS News",
+      "DW",
+      "Dawn",
+      "Euronews",
+      "France 24",
+      "Hindustan Times",
+      "Le Monde",
+      "NDTV",
+      "RTÉ",
+      "South China Morning Post",
+      "The Guardian",
+      "The Hindu",
+      "The Irish Times",
+      "The New York Times",
+      "The Times of Israel"
+     ],
+     "languages": [
+      "en"
+     ],
+     "firstSeen": "2026-12-26T12:59:00Z",
+     "lastSeen": "2026-12-27T12:29:32Z",
+     "sources": [
+      {
+       "source": "The Times of Israel",
+       "lang": "en",
+       "title": "Top Hamas official in charge of West Bank terror among 11 said killed in Gaza strikes",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzY5OXlaZlN2SFRhcjFxaHlTNmhKSmZKU3h0OTlEQ1pvMUkwdTRPVHQ0ZG1PalNPZlU4UkRBRzBxYUVnYWpOUWZJcjF3b2l3M0tvOTJ5V0M1cDZwd0ZURXlXOFNWVWZ0RHR3VWxlNjNkZldJU1dValIzNFYtMjFxVlduazdFZVlTX1BGVEpxUnJJYUpicHUwQTRTNFYtd2o1SENOYUw1NTJScTR5Qmk1cGJjc1hRMUJ2NXVVYtIBwgFBVV95cUxPTG0zbVUxMXliV0prZ0FrazZtbjJwUV9naDNLSXFkVVdhQ2tNVHkzTlFhdU85UDZPNGVXWE5nWXBHeXJhYmxqYkdLcXFGbUNmeUROLUVkYlZQMkEtNTVpclpLcGlIVm1BUjdDQzE3WWdHUDI3YTBnZFZrblV4MDRoOS1nQkNHRFVXUFFFX1lQN2N2VXpCU21ERGJSaG1TTUhlVlRNak41Y0p5NjliT3lZMXJ0ZUFWSUVqU3FDSkIwQ1d0UQ?oc=5",
+       "publishedAt": "2026-12-26T12:59:00Z"
+      },
+      {
+       "source": "RTÉ",
+       "lang": "en",
+       "title": "Israeli forces kill 11 in Gaza, including Hamas official",
+       "url": "https://www.rte.ie/news/world/2026/1226/1604065-gaza-deaths/",
+       "publishedAt": "2026-12-26T13:56:22Z"
+      },
+      {
+       "source": "Al-Monitor",
+       "lang": "en",
+       "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
+       "url": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-gaza-kill-nine-including-child-hamas-says-official-killed",
+       "publishedAt": "2026-12-26T14:46:28Z"
+      },
+      {
+       "source": "The Hindu",
+       "lang": "en",
+       "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+       "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
+       "publishedAt": "2026-12-26T15:40:25Z"
+      },
+      {
+       "source": "The Times of Israel",
+       "lang": "en",
+       "title": "IDF says it struck senior Hamas commander in Gaza",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3BRQVNrUUVva2pDcTYzSExEam1KQWhKSnQ5R01MY2tsdllNSWJOeXVqVzNHdkFKclNTSWxFbC1nSllqSnoyQXFWS3JnN2tnVGhTUU9oZk03UEtQWFQxTTFRY1JNTUJudzF0QzlyQ2l3R3JxcHNvM1hhYXlnb0xrM3VKS2luRDRyeWpwcS1iYlNJbDhMVW4xeDdZYw?oc=5",
+       "publishedAt": "2026-12-26T17:45:03Z"
+      },
+      {
+       "source": "The Times of Israel",
+       "lang": "en",
+       "title": "Target of latest IDF strike in Gaza was head of Hamas unit focused on West Bank terror — source",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRFhONElPNm5fb1NSa19uOWVjMVJCRzdDWkR0WHNKVkJod0JzUDctLWNVTklqRjlrUGNOU0JJZGYxWk5OVTN0VEZUSi1mRVNweVQ4QVQ4UFRJeFpiNnRVSTJEUGFmSExlVGlZd0h6MWxhbVZKbzhzMk1DcWFVdEZYdzVheHVTSmhRbXFhZEtaNUotWkVKVUxZQTRuTC00b2c5ejJUY0F4NXpyNEVqSHJRazZ4R1VicWJaOXZpdnRxbHlYUkJCWXFzZ0hhOEFkb2duOUxvaEF3?oc=5",
+       "publishedAt": "2026-12-26T18:00:03Z"
+      },
+      {
+       "source": "France 24",
+       "lang": "en",
+       "title": "Israeli strikes on Gaza kill at least 11, including child",
+       "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+       "publishedAt": "2026-12-26T18:17:40Z"
+      },
+      {
+       "source": "The Times of Israel",
+       "lang": "en",
+       "title": "Senior Hamas commander killed by Israeli strike in Gaza — reports",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclZ0UHBoWGtSV1BXWUYzN0ZSenpvRjlmVWNWcG9zMXI3NXEzRnA1ckZ0cy13WTVPaHRvOEJFU1hobEtWSGpJcDFuN2RVLWZOQkhTVElHcl82UUhDbHEyT3RGSXhvbldxRG9nYUc0LXFlUzRIUXBqWGI0THUxOUpkdXRVa2MyeGhFdFRTY3ZyYmRKajM4bThxWEh3WG1nMkx4Q1YtemJfYXViMEJQa3c?oc=5",
+       "publishedAt": "2026-12-26T18:30:03Z"
+      },
+      {
+       "source": "Al-Monitor",
+       "lang": "en",
+       "title": "Israeli forces kill 11 in Gaza, including top Hamas official",
+       "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official",
+       "publishedAt": "2026-12-26T18:30:20Z"
+      },
+      {
+       "source": "Hindustan Times",
+       "lang": "en",
+       "title": "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
+       "url": "https://www.hindustantimes.com/world-news/us-news/israeli-strikes-in-gaza-kill-nine-including-child-hamas-media-reports-a-commander-killed-101798311108061.html",
+       "publishedAt": "2026-12-26T18:51:47Z"
+      },
+      {
+       "source": "The Times of Israel",
+       "lang": "en",
+       "title": "IDF says it struck senior Hezbollah commander in Lebanon to ‘remove imminent threat’",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUdBZzhqc25yTGFWcjBTVG1vRFN6VUkwSnIzSHhtU1hGUTExNnBqcjlBeFI0TmQ4UHZLZ3FiYlJBLWp5YUg3MlhkU1ExY2dwV2JYcjg0cDZJRWViMklYT3drV2ZXa1dMMTIwekVBNHhQaWVkcTNUMkthY2h0WlBSX3FTRGVxMDhJM3V4ek5QWVZvRFZlZEJGejB6NkUxdFBVU0YtcU55eWtMMU9JS2o1cTcwUGhoYjc2VWRQYzU1QkoxbzAyLWVB?oc=5",
+       "publishedAt": "2026-12-26T20:15:03Z"
+      },
+      {
+       "source": "Hindustan Times",
+       "lang": "en",
+       "title": "Israeli strike in Lebanon targets Hezbollah's chief of staff for posing an 'imminent threat’",
+       "url": "https://www.hindustantimes.com/world-news/israeli-strike-targets-senior-hezbollah-official-in-lebanon-dubbed-imminent-threat-101798316261182.html",
+       "publishedAt": "2026-12-26T20:33:25Z"
+      },
+      {
+       "source": "The Times of Israel",
+       "lang": "en",
+       "title": "Hamas confirms head of its West Bank terror efforts killed in Israeli strike in Gaza",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnpmcWdjeU9keXdkVzB5SnpNQkI1RzlhYnZfT1FKOUl4alQ2SFpicUdRWVZxb2FxeUw0Y2djSXlJYk9LMFZVQ05vUTBaVGFiSXFob2VqazQxOTN6ZDZ0cnprQ2djMDJ0TkE1NzN3bmk5anY5M2FyNnFQeGltWUpvdGZQUndFd05iUkVnUDBjNGFVbEY3TTFCLWJ5WEpRVXhzbXRsOTg5V2FXU05Ha1VlOGRsZFRjVWRISC15bEpxSlRfc0Q5em9STzhn?oc=5",
+       "publishedAt": "2026-12-26T21:35:03Z"
+      },
+      {
+       "source": "The Times of Israel",
+       "lang": "en",
+       "title": "IDF confirms killing Hamas official in charge of West Bank terror efforts in Gaza strike",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTkZ2YTVqaWM4NmozT0MwQzA3bEUxb29CVzE1QURzRFFBQkFMcFRDbzl1WFpQT0dEQWZkUVpuQ3VocExndDdwcnNaX2xnOC1Eb1ZHRUVhZHhfc1Zadlp0RmU5SmljeEtVV25xNTZfMUx0YmNmdTNJSzhpLXVLdWZZYTl5Q1hMQllvdTlEd0h2WjhmN1VOWHBCUmlDcHh1YklTNVBfUGliNzNHSWZkMmRMdHdyWmdKUXROalBsUGh4a3Y5djZ4UEVKNERKQnEzR1k?oc=5",
+       "publishedAt": "2026-12-26T22:00:03Z"
+      },
+      {
+       "source": "The New York Times",
+       "lang": "en",
+       "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+       "publishedAt": "2026-12-26T22:26:50Z"
+      },
+      {
+       "source": "South China Morning Post",
+       "lang": "en",
+       "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+       "publishedAt": "2026-12-26T22:40:34Z"
+      },
+      {
+       "source": "Axios",
+       "lang": "en",
+       "title": "Hezbollah confirms its top military commander was assassinated by Israel",
+       "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+       "publishedAt": "2026-12-27T04:22:52Z"
+      },
+      {
+       "source": "Al-Monitor",
+       "lang": "en",
+       "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
+       "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-will-strike-hezbollah-bekaa-after-killing-groups",
+       "publishedAt": "2026-12-27T04:46:28Z"
+      },
+      {
+       "source": "CBS News",
+       "lang": "en",
+       "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+       "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+       "publishedAt": "2026-12-27T04:50:12Z"
+      },
+      {
+       "source": "RTÉ",
+       "lang": "en",
+       "title": "Senior Hezbollah commander killed in Israeli strike",
+       "url": "https://www.rte.ie/news/2026/1227/1604090-israel-hezbollah-commander-strike/",
+       "publishedAt": "2026-12-27T05:11:54Z"
+      },
+      {
+       "source": "Dawn",
+       "lang": "en",
+       "title": "Israeli military kills Hezbollah commander, group says",
+       "url": "https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says",
+       "publishedAt": "2026-12-27T05:14:54Z"
+      },
+      {
+       "source": "The Guardian",
+       "lang": "en",
+       "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+       "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+       "publishedAt": "2026-12-27T05:40:00Z"
+      },
+      {
+       "source": "Hindustan Times",
+       "lang": "en",
+       "title": "Israel kills senior Hezbollah commander in strike near Beirut, first under Eisenkot govt",
+       "url": "https://www.hindustantimes.com/world-news/israel-kills-senior-hezbollah-commander-mohammad-ali-sharaf-hajj-abu-issa-in-strike-near-beirut-first-under-eisenkot-govt-101798347935883.html",
+       "publishedAt": "2026-12-27T06:03:41Z"
+      },
+      {
+       "source": "DW",
+       "lang": "en",
+       "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+       "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+       "publishedAt": "2026-12-27T06:17:00Z"
+      },
+      {
+       "source": "NDTV",
+       "lang": "en",
+       "title": "Israel Kills Hezbollah Chief Of Staff In Strike Near Beirut",
+       "url": "https://www.ndtv.com/world-news/israel-kills-hezbollah-chief-of-staff-in-strike-near-beirut-12517182",
+       "publishedAt": "2026-12-27T06:31:54Z"
+      },
+      {
+       "source": "Euronews",
+       "lang": "en",
+       "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+       "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+       "publishedAt": "2026-12-27T07:00:36Z"
+      },
+      {
+       "source": "The Hindu",
+       "lang": "en",
+       "title": "Hezbollah senior commander killed in Israeli strike, armed group confirms",
+       "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+       "publishedAt": "2026-12-27T07:07:59Z"
+      },
+      {
+       "source": "The Irish Times",
+       "lang": "en",
+       "title": "Israeli strikes in Gaza kill nine, including child, and Hamas says official killed",
+       "url": "https://www.irishtimes.com/world/2026/12/27/israeli-strikes-in-gaza-kill-nine-including-child-and-hamas-says-official-killed/",
+       "publishedAt": "2026-12-27T08:19:36Z"
+      },
+      {
+       "source": "Al Jazeera",
+       "lang": "en",
+       "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+       "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+       "publishedAt": "2026-12-27T09:15:20Z"
+      },
+      {
+       "source": "France 24",
+       "lang": "en",
+       "title": "Hezbollah confirms death of chief of staff in Israeli strike",
+       "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+       "publishedAt": "2026-12-27T09:31:58Z"
+      },
+      {
+       "source": "Le Monde",
+       "lang": "en",
+       "title": "Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander",
+       "url": "https://www.lemonde.fr/en/international/article/2026/12/27/hezbollah-confirms-death-of-senior-commander-in-israeli-strike_6813919_4.html",
+       "publishedAt": "2026-12-27T09:42:14Z"
+      },
+      {
+       "source": "Al-Monitor",
+       "lang": "en",
+       "title": "Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander",
+       "url": "https://www.al-monitor.com/originals/2026/12/lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander",
+       "publishedAt": "2026-12-27T11:30:22Z"
+      },
+      {
+       "source": "Al-Monitor",
+       "lang": "en",
+       "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+       "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military",
+       "publishedAt": "2026-12-27T11:46:28Z"
+      },
+      {
+       "source": "BBC",
+       "lang": "en",
+       "title": "Hezbollah's top military commander killed in Israeli air strike",
+       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+       "publishedAt": "2026-12-27T12:29:32Z"
+      }
+     ],
+     "topic": "guerras",
+     "id": "mundo-2",
+     "mundoGeneral": false,
+     "mundoRegions": [
+      "asia"
+     ],
+     "chips": [
+      {
+       "id": "asia",
+       "label": "Asia"
+      }
+     ],
+     "lastArticle": "2026-12-27T12:29:32Z",
+     "fresh": "sigue",
+     "firstShown": "2026-12-26T21:17:20Z",
+     "stale": false,
+     "narrKind": "extracto",
+     "narrEn": "RTÉ reports: A Hezbollah military commander was killed in an Israeli airstrike in the south of Beirut, the Iran-backed militants said, the first such attack on a senior Hezbollah figure under Israel's new leadership. According to The New York Times, the Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. According to CBS News, the Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut. Hindustan Times reports: Hezbollah chief of staff Mohammad Ali Sharaf died in “a treacherous Israeli attack”, the group said.",
+     "narrNEn": 4
+    },
+    {
      "headline": "Israel habla de 31 policías heridos y 100 detenidos en protestas pro-Netanyahu en Tel Aviv",
      "headlineLang": "es",
      "headlineEs": "Israel habla de 31 policías heridos y 100 detenidos en protestas pro-Netanyahu en Tel Aviv",
@@ -10636,302 +10901,6 @@
      "narrNEn": 4
     },
     {
-     "headline": "Hezbollah says top commander killed in Israeli strike near Beirut",
-     "headlineLang": "en",
-     "headlineEs": null,
-     "headlineEn": "Hezbollah says top commander killed in Israeli strike near Beirut",
-     "summaryEs": null,
-     "summaryEsSource": null,
-     "summaryEn": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the closest to the capital, Beirut, since…",
-     "summaryEnSource": "The Guardian",
-     "outlets": 19,
-     "outletNames": [
-      "Al Jazeera",
-      "Al-Monitor",
-      "Axios",
-      "BBC",
-      "CBS News",
-      "DW",
-      "Dawn",
-      "Euronews",
-      "France 24",
-      "Hindustan Times",
-      "Le Monde",
-      "NDTV",
-      "RTÉ",
-      "South China Morning Post",
-      "The Guardian",
-      "The Hindu",
-      "The Irish Times",
-      "The New York Times",
-      "The Times of Israel"
-     ],
-     "languages": [
-      "en"
-     ],
-     "firstSeen": "2026-12-26T12:59:00Z",
-     "lastSeen": "2026-12-27T11:46:28Z",
-     "sources": [
-      {
-       "source": "The Times of Israel",
-       "lang": "en",
-       "title": "Top Hamas official in charge of West Bank terror among 11 said killed in Gaza strikes",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzY5OXlaZlN2SFRhcjFxaHlTNmhKSmZKU3h0OTlEQ1pvMUkwdTRPVHQ0ZG1PalNPZlU4UkRBRzBxYUVnYWpOUWZJcjF3b2l3M0tvOTJ5V0M1cDZwd0ZURXlXOFNWVWZ0RHR3VWxlNjNkZldJU1dValIzNFYtMjFxVlduazdFZVlTX1BGVEpxUnJJYUpicHUwQTRTNFYtd2o1SENOYUw1NTJScTR5Qmk1cGJjc1hRMUJ2NXVVYtIBwgFBVV95cUxPTG0zbVUxMXliV0prZ0FrazZtbjJwUV9naDNLSXFkVVdhQ2tNVHkzTlFhdU85UDZPNGVXWE5nWXBHeXJhYmxqYkdLcXFGbUNmeUROLUVkYlZQMkEtNTVpclpLcGlIVm1BUjdDQzE3WWdHUDI3YTBnZFZrblV4MDRoOS1nQkNHRFVXUFFFX1lQN2N2VXpCU21ERGJSaG1TTUhlVlRNak41Y0p5NjliT3lZMXJ0ZUFWSUVqU3FDSkIwQ1d0UQ?oc=5",
-       "publishedAt": "2026-12-26T12:59:00Z"
-      },
-      {
-       "source": "RTÉ",
-       "lang": "en",
-       "title": "Israeli forces kill 11 in Gaza, including Hamas official",
-       "url": "https://www.rte.ie/news/world/2026/1226/1604065-gaza-deaths/",
-       "publishedAt": "2026-12-26T13:56:22Z"
-      },
-      {
-       "source": "Al-Monitor",
-       "lang": "en",
-       "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
-       "url": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-gaza-kill-nine-including-child-hamas-says-official-killed",
-       "publishedAt": "2026-12-26T14:46:28Z"
-      },
-      {
-       "source": "The Hindu",
-       "lang": "en",
-       "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
-       "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
-       "publishedAt": "2026-12-26T15:40:25Z"
-      },
-      {
-       "source": "The Times of Israel",
-       "lang": "en",
-       "title": "IDF says it struck senior Hamas commander in Gaza",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3BRQVNrUUVva2pDcTYzSExEam1KQWhKSnQ5R01MY2tsdllNSWJOeXVqVzNHdkFKclNTSWxFbC1nSllqSnoyQXFWS3JnN2tnVGhTUU9oZk03UEtQWFQxTTFRY1JNTUJudzF0QzlyQ2l3R3JxcHNvM1hhYXlnb0xrM3VKS2luRDRyeWpwcS1iYlNJbDhMVW4xeDdZYw?oc=5",
-       "publishedAt": "2026-12-26T17:45:03Z"
-      },
-      {
-       "source": "The Times of Israel",
-       "lang": "en",
-       "title": "Target of latest IDF strike in Gaza was head of Hamas unit focused on West Bank terror — source",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRFhONElPNm5fb1NSa19uOWVjMVJCRzdDWkR0WHNKVkJod0JzUDctLWNVTklqRjlrUGNOU0JJZGYxWk5OVTN0VEZUSi1mRVNweVQ4QVQ4UFRJeFpiNnRVSTJEUGFmSExlVGlZd0h6MWxhbVZKbzhzMk1DcWFVdEZYdzVheHVTSmhRbXFhZEtaNUotWkVKVUxZQTRuTC00b2c5ejJUY0F4NXpyNEVqSHJRazZ4R1VicWJaOXZpdnRxbHlYUkJCWXFzZ0hhOEFkb2duOUxvaEF3?oc=5",
-       "publishedAt": "2026-12-26T18:00:03Z"
-      },
-      {
-       "source": "France 24",
-       "lang": "en",
-       "title": "Israeli strikes on Gaza kill at least 11, including child",
-       "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-       "publishedAt": "2026-12-26T18:17:40Z"
-      },
-      {
-       "source": "The Times of Israel",
-       "lang": "en",
-       "title": "Senior Hamas commander killed by Israeli strike in Gaza — reports",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclZ0UHBoWGtSV1BXWUYzN0ZSenpvRjlmVWNWcG9zMXI3NXEzRnA1ckZ0cy13WTVPaHRvOEJFU1hobEtWSGpJcDFuN2RVLWZOQkhTVElHcl82UUhDbHEyT3RGSXhvbldxRG9nYUc0LXFlUzRIUXBqWGI0THUxOUpkdXRVa2MyeGhFdFRTY3ZyYmRKajM4bThxWEh3WG1nMkx4Q1YtemJfYXViMEJQa3c?oc=5",
-       "publishedAt": "2026-12-26T18:30:03Z"
-      },
-      {
-       "source": "Al-Monitor",
-       "lang": "en",
-       "title": "Israeli forces kill 11 in Gaza, including top Hamas official",
-       "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official",
-       "publishedAt": "2026-12-26T18:30:20Z"
-      },
-      {
-       "source": "Hindustan Times",
-       "lang": "en",
-       "title": "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
-       "url": "https://www.hindustantimes.com/world-news/us-news/israeli-strikes-in-gaza-kill-nine-including-child-hamas-media-reports-a-commander-killed-101798311108061.html",
-       "publishedAt": "2026-12-26T18:51:47Z"
-      },
-      {
-       "source": "The Times of Israel",
-       "lang": "en",
-       "title": "IDF says it struck senior Hezbollah commander in Lebanon to ‘remove imminent threat’",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUdBZzhqc25yTGFWcjBTVG1vRFN6VUkwSnIzSHhtU1hGUTExNnBqcjlBeFI0TmQ4UHZLZ3FiYlJBLWp5YUg3MlhkU1ExY2dwV2JYcjg0cDZJRWViMklYT3drV2ZXa1dMMTIwekVBNHhQaWVkcTNUMkthY2h0WlBSX3FTRGVxMDhJM3V4ek5QWVZvRFZlZEJGejB6NkUxdFBVU0YtcU55eWtMMU9JS2o1cTcwUGhoYjc2VWRQYzU1QkoxbzAyLWVB?oc=5",
-       "publishedAt": "2026-12-26T20:15:03Z"
-      },
-      {
-       "source": "Hindustan Times",
-       "lang": "en",
-       "title": "Israeli strike in Lebanon targets Hezbollah's chief of staff for posing an 'imminent threat’",
-       "url": "https://www.hindustantimes.com/world-news/israeli-strike-targets-senior-hezbollah-official-in-lebanon-dubbed-imminent-threat-101798316261182.html",
-       "publishedAt": "2026-12-26T20:33:25Z"
-      },
-      {
-       "source": "The Times of Israel",
-       "lang": "en",
-       "title": "Hamas confirms head of its West Bank terror efforts killed in Israeli strike in Gaza",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnpmcWdjeU9keXdkVzB5SnpNQkI1RzlhYnZfT1FKOUl4alQ2SFpicUdRWVZxb2FxeUw0Y2djSXlJYk9LMFZVQ05vUTBaVGFiSXFob2VqazQxOTN6ZDZ0cnprQ2djMDJ0TkE1NzN3bmk5anY5M2FyNnFQeGltWUpvdGZQUndFd05iUkVnUDBjNGFVbEY3TTFCLWJ5WEpRVXhzbXRsOTg5V2FXU05Ha1VlOGRsZFRjVWRISC15bEpxSlRfc0Q5em9STzhn?oc=5",
-       "publishedAt": "2026-12-26T21:35:03Z"
-      },
-      {
-       "source": "The Times of Israel",
-       "lang": "en",
-       "title": "IDF confirms killing Hamas official in charge of West Bank terror efforts in Gaza strike",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTkZ2YTVqaWM4NmozT0MwQzA3bEUxb29CVzE1QURzRFFBQkFMcFRDbzl1WFpQT0dEQWZkUVpuQ3VocExndDdwcnNaX2xnOC1Eb1ZHRUVhZHhfc1Zadlp0RmU5SmljeEtVV25xNTZfMUx0YmNmdTNJSzhpLXVLdWZZYTl5Q1hMQllvdTlEd0h2WjhmN1VOWHBCUmlDcHh1YklTNVBfUGliNzNHSWZkMmRMdHdyWmdKUXROalBsUGh4a3Y5djZ4UEVKNERKQnEzR1k?oc=5",
-       "publishedAt": "2026-12-26T22:00:03Z"
-      },
-      {
-       "source": "The New York Times",
-       "lang": "en",
-       "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
-       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
-       "publishedAt": "2026-12-26T22:26:50Z"
-      },
-      {
-       "source": "South China Morning Post",
-       "lang": "en",
-       "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
-       "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
-       "publishedAt": "2026-12-26T22:40:34Z"
-      },
-      {
-       "source": "Axios",
-       "lang": "en",
-       "title": "Hezbollah confirms its top military commander was assassinated by Israel",
-       "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
-       "publishedAt": "2026-12-27T04:22:52Z"
-      },
-      {
-       "source": "Al-Monitor",
-       "lang": "en",
-       "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
-       "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-will-strike-hezbollah-bekaa-after-killing-groups",
-       "publishedAt": "2026-12-27T04:46:28Z"
-      },
-      {
-       "source": "CBS News",
-       "lang": "en",
-       "title": "Israel says it targeted Hezbollah's chief of staff in strike",
-       "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-       "publishedAt": "2026-12-27T04:50:12Z"
-      },
-      {
-       "source": "RTÉ",
-       "lang": "en",
-       "title": "Senior Hezbollah commander killed in Israeli strike",
-       "url": "https://www.rte.ie/news/2026/1227/1604090-israel-hezbollah-commander-strike/",
-       "publishedAt": "2026-12-27T05:11:54Z"
-      },
-      {
-       "source": "Dawn",
-       "lang": "en",
-       "title": "Israeli military kills Hezbollah commander, group says",
-       "url": "https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says",
-       "publishedAt": "2026-12-27T05:14:54Z"
-      },
-      {
-       "source": "The Guardian",
-       "lang": "en",
-       "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-       "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-       "publishedAt": "2026-12-27T05:40:00Z"
-      },
-      {
-       "source": "Hindustan Times",
-       "lang": "en",
-       "title": "Israel kills senior Hezbollah commander in strike near Beirut, first under Eisenkot govt",
-       "url": "https://www.hindustantimes.com/world-news/israel-kills-senior-hezbollah-commander-mohammad-ali-sharaf-hajj-abu-issa-in-strike-near-beirut-first-under-eisenkot-govt-101798347935883.html",
-       "publishedAt": "2026-12-27T06:03:41Z"
-      },
-      {
-       "source": "DW",
-       "lang": "en",
-       "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
-       "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
-       "publishedAt": "2026-12-27T06:17:00Z"
-      },
-      {
-       "source": "NDTV",
-       "lang": "en",
-       "title": "Israel Kills Hezbollah Chief Of Staff In Strike Near Beirut",
-       "url": "https://www.ndtv.com/world-news/israel-kills-hezbollah-chief-of-staff-in-strike-near-beirut-12517182",
-       "publishedAt": "2026-12-27T06:31:54Z"
-      },
-      {
-       "source": "BBC",
-       "lang": "en",
-       "title": "Hezbollah's top military commander killed in Israeli air strike",
-       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-       "publishedAt": "2026-12-27T06:48:17Z"
-      },
-      {
-       "source": "Euronews",
-       "lang": "en",
-       "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
-       "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-       "publishedAt": "2026-12-27T07:00:36Z"
-      },
-      {
-       "source": "The Hindu",
-       "lang": "en",
-       "title": "Hezbollah senior commander killed in Israeli strike, armed group confirms",
-       "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
-       "publishedAt": "2026-12-27T07:07:59Z"
-      },
-      {
-       "source": "The Irish Times",
-       "lang": "en",
-       "title": "Israeli strikes in Gaza kill nine, including child, and Hamas says official killed",
-       "url": "https://www.irishtimes.com/world/2026/12/27/israeli-strikes-in-gaza-kill-nine-including-child-and-hamas-says-official-killed/",
-       "publishedAt": "2026-12-27T08:19:36Z"
-      },
-      {
-       "source": "Al Jazeera",
-       "lang": "en",
-       "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-       "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-       "publishedAt": "2026-12-27T09:15:20Z"
-      },
-      {
-       "source": "France 24",
-       "lang": "en",
-       "title": "Hezbollah confirms death of chief of staff in Israeli strike",
-       "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
-       "publishedAt": "2026-12-27T09:31:58Z"
-      },
-      {
-       "source": "Le Monde",
-       "lang": "en",
-       "title": "Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander",
-       "url": "https://www.lemonde.fr/en/international/article/2026/12/27/hezbollah-confirms-death-of-senior-commander-in-israeli-strike_6813919_4.html",
-       "publishedAt": "2026-12-27T09:42:14Z"
-      },
-      {
-       "source": "Al-Monitor",
-       "lang": "en",
-       "title": "Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander",
-       "url": "https://www.al-monitor.com/originals/2026/12/lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander",
-       "publishedAt": "2026-12-27T11:30:22Z"
-      },
-      {
-       "source": "Al-Monitor",
-       "lang": "en",
-       "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-       "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military",
-       "publishedAt": "2026-12-27T11:46:28Z"
-      }
-     ],
-     "topic": "guerras",
-     "id": "mundo-2",
-     "mundoGeneral": false,
-     "mundoRegions": [
-      "asia"
-     ],
-     "chips": [
-      {
-       "id": "asia",
-       "label": "Asia"
-      }
-     ],
-     "lastArticle": "2026-12-27T11:46:28Z",
-     "fresh": "sigue",
-     "firstShown": "2026-12-26T21:17:20Z",
-     "stale": false,
-     "narrKind": "extracto",
-     "narrEn": "RTÉ reports: A Hezbollah military commander was killed in an Israeli airstrike in the south of Beirut, the Iran-backed militants said, the first such attack on a senior Hezbollah figure under Israel's new leadership. According to The New York Times, the Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. According to CBS News, the Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut. Hindustan Times reports: Hezbollah chief of staff Mohammad Ali Sharaf died in “a treacherous Israeli attack”, the group said.",
-     "narrNEn": 4
-    },
-    {
      "headline": "Polonia intercepta un avión de reconocimiento ruso en el mar Báltico y halla otro dron en su territorio",
      "headlineLang": "es",
      "headlineEs": "Polonia intercepta un avión de reconocimiento ruso en el mar Báltico y halla otro dron en su territorio",
@@ -11149,15 +11118,15 @@
      "narrNEn": 4
     },
     {
-     "headline": "Serbia celebra elecciones presidenciales tras la explosión en Baric y en medio de la ola de cambio",
-     "headlineLang": "es",
-     "headlineEs": "Serbia celebra elecciones presidenciales tras la explosión en Baric y en medio de la ola de cambio",
+     "headline": "Serbians vote in presidential election overshadowed by a deadly factory blast",
+     "headlineLang": "en",
+     "headlineEs": null,
      "headlineEn": "Serbians vote in presidential election overshadowed by a deadly factory blast",
-     "summaryEs": "El partido del presidente saliente Aleksandar Vučić se ha retirado de la carrera, denunciando \"terror revolucionario\" ante una ola de detenciones e investigaciones por corrupción.",
-     "summaryEsSource": "Euronews Español",
+     "summaryEs": null,
+     "summaryEsSource": null,
      "summaryEn": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. But the campaigning for the presidential race has been discreet since the deadly blasts on 12 December in the town of Baric.",
      "summaryEnSource": "RFI",
-     "outlets": 13,
+     "outlets": 12,
      "outletNames": [
       "Al Jazeera",
       "Bloomberg",
@@ -11165,7 +11134,6 @@
       "Euronews",
       "Financial Times",
       "France 24",
-      "La Tercera (Chile)",
       "Le Monde",
       "NPR",
       "RFI",
@@ -11174,11 +11142,10 @@
       "The Irish Times"
      ],
      "languages": [
-      "en",
-      "es"
+      "en"
      ],
      "firstSeen": "2026-12-26T09:34:27Z",
-     "lastSeen": "2026-12-27T11:45:03Z",
+     "lastSeen": "2026-12-27T11:44:46Z",
      "sources": [
       {
        "source": "France 24",
@@ -11186,27 +11153,6 @@
        "title": "Vucic's SNS boycotting presidential vote",
        "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
        "publishedAt": "2026-12-26T09:34:27Z"
-      },
-      {
-       "source": "Euronews",
-       "lang": "en",
-       "title": "Serbia holds presidential elections after factory blast and political shift",
-       "url": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift",
-       "publishedAt": "2026-12-26T11:37:33Z"
-      },
-      {
-       "source": "Euronews Español",
-       "lang": "es",
-       "title": "Serbia celebra elecciones presidenciales tras la explosión en Baric y en medio de la ola de cambio",
-       "url": "https://es.euronews.com/2026/12/26/serbia-celebra-elecciones-presidenciales-tras-la-explosion-en-baric-y-en-medio-de-la-ola-d",
-       "publishedAt": "2026-12-26T15:18:43Z"
-      },
-      {
-       "source": "RFI Español",
-       "lang": "es",
-       "title": "Serbia elige presidente tras la mortífera explosión y ola de cambio en las legislativas",
-       "url": "https://www.rfi.fr/es/europa/20261226-serbia-elige-presidente-tras-la-mort%C3%ADfera-explosi%C3%B3n-y-ola-de-cambio-en-las-legislativas",
-       "publishedAt": "2026-12-26T15:44:13Z"
       },
       {
        "source": "France 24",
@@ -11305,17 +11251,10 @@
        "title": "Serbs vote for president to succeed Vučić in new political era",
        "url": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda",
        "publishedAt": "2026-12-27T11:44:46Z"
-      },
-      {
-       "source": "La Tercera (Chile)",
-       "lang": "es",
-       "title": "Serbia celebra elecciones presidenciales marcadas por el movimiento estudiantil y la reciente tragedia en Baric",
-       "url": "https://www.latercera.com/mundo/noticia/serbia-celebra-elecciones-presidenciales-marcadas-por-el-movimiento-estudiantil-y-la-reciente-tragedia-en-baric/",
-       "publishedAt": "2026-12-27T11:45:03Z"
       }
      ],
      "topic": "politica",
-     "id": "mundo-7",
+     "id": "mundo-9",
      "mundoGeneral": false,
      "mundoRegions": [
       "europa"
@@ -11326,13 +11265,11 @@
        "label": "Europa"
       }
      ],
-     "lastArticle": "2026-12-27T11:45:03Z",
+     "lastArticle": "2026-12-27T11:44:46Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T03:25:30Z",
      "stale": false,
      "narrKind": "extracto",
-     "narrEs": "Según La Tercera (Chile), el académico Radomir Saicić lidera la candidatura del movimiento estudiantil tras la caída del Gobierno de Aleksandar Vucić. RFI Español informa: Serbia celebra este domingo elecciones a la presidencia, bajo sombra de la reciente explosión devastadora en una fábrica de armamento, que conmocionó al país y paralizó prácticamente la campaña electoral y luego de los comicios parlamentarios de octubre que dieron la mayoría al movimiento liderado por los estudiantes. Según Euronews Español, el partido del presidente saliente Aleksandar Vučić se ha retirado de la carrera, denunciando \"terror revolucionario\" ante una ola de detenciones e investigaciones por corrupción.",
-     "narrNEs": 3,
      "narrEn": "According to France 24, polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. According to Al Jazeera, student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning. According to Le Monde, two months after its historic victory in the parliamentary elections, the student movement, with Professor Radomir Saicic as its candidate, heads into Sunday's election as the clear favorite. According to Euronews, the vote comes two weeks after a deadly blast at an explosives factory killed at least 20 people and injured more than 1,700 others.",
      "narrNEn": 4
     },
@@ -11874,13 +11811,6 @@
        "publishedAt": "2026-12-27T03:56:45Z"
       },
       {
-       "source": "Hindustan Times",
-       "lang": "en",
-       "title": "‘Licence to kill?’: Awami League slams Bangladesh crackdown order; BNP says Sheikh Hasina fomenting unrest",
-       "url": "https://www.hindustantimes.com/world-news/licence-to-kill-awami-league-slams-bangladesh-crackdown-order-bnp-says-sheikh-hasina-fomenting-unrest-101798338740325.html",
-       "publishedAt": "2026-12-27T04:22:23Z"
-      },
-      {
        "source": "Dawn",
        "lang": "en",
        "title": "Indian border traders fear disruption from Hasina's promised return",
@@ -11930,18 +11860,18 @@
        "publishedAt": "2026-12-27T07:17:03Z"
       },
       {
-       "source": "The Hindu",
-       "lang": "en",
-       "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
-       "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
-       "publishedAt": "2026-12-27T07:42:23Z"
-      },
-      {
        "source": "Punch",
        "lang": "en",
        "title": "Bangladesh prosecutor vows to arrest ex-PM Hasina on return from exile",
        "url": "https://punchng.com/bangladesh-prosecutor-vows-to-arrest-ex-pm-hasina-on-return-from-exile/",
        "publishedAt": "2026-12-27T09:35:49Z"
+      },
+      {
+       "source": "The Hindu",
+       "lang": "en",
+       "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
+       "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+       "publishedAt": "2026-12-27T10:01:25Z"
       },
       {
        "source": "Hindustan Times",
@@ -11951,7 +11881,7 @@
        "publishedAt": "2026-12-27T10:44:39Z"
       }
      ],
-     "id": "mundo-8",
+     "id": "mundo-7",
      "mundoGeneral": true,
      "mundoRegions": [
       "asia"
@@ -11969,6 +11899,101 @@
      "narrKind": "extracto",
      "narrEn": "According to CNA, hasina said she would not be deterred by a death warrant, but the government has dismissed her plan as political theatre. The Straits Times reports: Ousted Bangladesh premier Sheikh Hasina will attempt to enter the country on Dec 28. According to Al Jazeera, more than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest. DW reports: Sheikh Hasina's Awami League party announced that she plans to return home to Bangladesh on Monday.",
      "narrNEn": 4
+    },
+    {
+     "headline": "Feijóo pide a los partidos que no irán a consultas con el Rey que “reconsideren” su plante",
+     "headlineLang": "es",
+     "headlineEs": "Feijóo pide a los partidos que no irán a consultas con el Rey que “reconsideren” su plante",
+     "headlineEn": null,
+     "summaryEs": "El líder del PP califica de “mala educación” la ausencia de cinco formaciones, una práctica habitual entre los partidos independentistas y republicanos",
+     "summaryEsSource": "La Vanguardia",
+     "summaryEn": null,
+     "summaryEnSource": null,
+     "outlets": 7,
+     "outletNames": [
+      "20minutos",
+      "ABC",
+      "El Confidencial",
+      "El Mundo",
+      "Europa Press",
+      "La Vanguardia",
+      "elDiario.es"
+     ],
+     "languages": [
+      "es"
+     ],
+     "firstSeen": "2026-12-27T10:11:58Z",
+     "lastSeen": "2026-12-27T12:21:56Z",
+     "sources": [
+      {
+       "source": "Europa Press",
+       "lang": "es",
+       "title": "Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
+       "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-formaciones-no-iran-ronda-rey-reconsideren-no-hay-epica-desconsideracion-20261227111158.html",
+       "publishedAt": "2026-12-27T10:11:58Z"
+      },
+      {
+       "source": "La Vanguardia",
+       "lang": "es",
+       "title": "Feijóo pide a los partidos que no irán a consultas con el Rey que “reconsideren” su plante",
+       "url": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
+       "publishedAt": "2026-12-27T10:32:17Z"
+      },
+      {
+       "source": "El Confidencial",
+       "lang": "es",
+       "title": "Feijóo tacha de \"mala educación\" el plantón de los independentistas al rey a un día de que comience la ronda de consultas",
+       "url": "https://www.elconfidencial.com/espana/2026-12-27/cayetana-alvarez-de-toledo-mesa-del-congreso-presidenta_4494428/",
+       "publishedAt": "2026-12-27T10:41:00Z"
+      },
+      {
+       "source": "20minutos",
+       "lang": "es",
+       "title": "Feijóo pide a los partidos que no irán a la ronda del Rey que rectifiquen: \"No pueden disfrazar de rebeldía lo que es mala educación\"",
+       "url": "https://www.20minutos.es/nacional/feijoo-pide-rectificar-los-partidos-que-no-iran-ronda-rey-no-pueden-disfrazar-rebeldia-que-es-mala-educacion_7078022_0.html",
+       "publishedAt": "2026-12-27T10:49:44Z"
+      },
+      {
+       "source": "El Mundo",
+       "lang": "es",
+       "title": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
+       "url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html",
+       "publishedAt": "2026-12-27T11:06:39Z"
+      },
+      {
+       "source": "ABC",
+       "lang": "es",
+       "title": "Feijóo insta a los grupos nacionalistas que se replanteen el plantón al Rey: «En realidad es mala educación»",
+       "url": "https://www.abc.es/espana/feijoo-insta-grupos-nacionalistas-replanteen-planton-rey-20261227130005-nt.html",
+       "publishedAt": "2026-12-27T12:17:45Z"
+      },
+      {
+       "source": "elDiario.es",
+       "lang": "es",
+       "title": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
+       "url": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
+       "publishedAt": "2026-12-27T12:21:56Z"
+      }
+     ],
+     "topic": "politica",
+     "id": "mundo-24",
+     "mundoGeneral": false,
+     "mundoRegions": [
+      "europa"
+     ],
+     "chips": [
+      {
+       "id": "europa",
+       "label": "Europa"
+      }
+     ],
+     "lastArticle": "2026-12-27T12:21:56Z",
+     "fresh": "sigue",
+     "firstShown": "2026-12-27T12:24:21Z",
+     "stale": false,
+     "narrKind": "extracto",
+     "narrEs": "Según ABC, el líder del Partido Popular Alberto Núñez Feijóo ha pedido que «reconsideren su posición» a todos los grupos parlamentarios que no piensan asistir a la ronda de contactos iniciada por el Rey Felipe VI. 20minutos informa: Adelante Andalucía, EH Bildu, ERC, Junts y BNG han anunciado que no acudirán a las consultas del monarca previas a la investidura.",
+     "narrNEs": 2
     },
     {
      "headline": "Zelenski advierte de que Rusia prepara un ataque masivo inminente: \"Están acumulando misiles para antes de fin de año\"",
@@ -12597,91 +12622,88 @@
      "narrNEn": 4
     },
     {
-     "headline": "Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
-     "headlineLang": "es",
-     "headlineEs": "Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
-     "headlineEn": null,
-     "summaryEs": "El presidente del PP, Alberto Núñez Feijóo, ha pedido a los grupos parlamentarios que han comunicado que no asistirán a la ronda de contactos iniciada por el Rey que \"reconsideren su posición\", y ha defendido que \"es compatible la discrepancia ideológica con el respeto\".",
-     "summaryEsSource": "Europa Press",
-     "summaryEn": null,
-     "summaryEnSource": null,
+     "headline": "Why have US lawmakers warned Trump over attacking Cuba?",
+     "headlineLang": "en",
+     "headlineEs": null,
+     "headlineEn": "Why have US lawmakers warned Trump over attacking Cuba?",
+     "summaryEs": null,
+     "summaryEsSource": null,
+     "summaryEn": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+     "summaryEnSource": "Al Jazeera",
      "outlets": 6,
      "outletNames": [
-      "20minutos",
-      "ABC",
-      "El Confidencial",
-      "El Mundo",
-      "Europa Press",
-      "La Vanguardia"
+      "Al Jazeera",
+      "CBS News",
+      "NBC News",
+      "The Guardian",
+      "The Irish Times",
+      "USA Today"
      ],
      "languages": [
-      "es"
+      "en"
      ],
-     "firstSeen": "2026-12-27T10:11:58Z",
-     "lastSeen": "2026-12-27T12:10:19Z",
+     "firstSeen": "2026-12-26T19:41:00Z",
+     "lastSeen": "2026-12-27T12:13:07Z",
      "sources": [
       {
-       "source": "Europa Press",
-       "lang": "es",
-       "title": "Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
-       "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-formaciones-no-iran-ronda-rey-reconsideren-no-hay-epica-desconsideracion-20261227111158.html",
-       "publishedAt": "2026-12-27T10:11:58Z"
+       "source": "USA Today",
+       "lang": "en",
+       "title": "Lawmakers warn against military action in Cuba",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkpJeVBGa1VGeWF2VkNMNksxeUFJMkppZnZSY2pRWFVEUlgyVjJKLVZNX3RJSHltRWdKdWoyemVEMHNOanZXOTlDcGdVSEVGWmJIRDdmMkpVbjVDVGw1WlB4TVhNdV9nQkw3bFgyYUtFWXRkY2ZOcEdhS3VlelpJSlpOVXhaa0szUjB6bGZmcWM1eS1VOU4ydzRQRmFkX1VfNmdJYkhn?oc=5",
+       "publishedAt": "2026-12-26T19:41:00Z"
       },
       {
-       "source": "La Vanguardia",
-       "lang": "es",
-       "title": "Feijóo pide a los partidos que no irán a consultas con el Rey que “reconsideren” su plante",
-       "url": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
-       "publishedAt": "2026-12-27T10:32:17Z"
+       "source": "The Guardian",
+       "lang": "en",
+       "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+       "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+       "publishedAt": "2026-12-26T22:47:40Z"
       },
       {
-       "source": "El Confidencial",
-       "lang": "es",
-       "title": "Feijóo tacha de \"mala educación\" el plantón de los independentistas al Rey a un día de que comiencen la ronda de consultas",
-       "url": "https://www.elconfidencial.com/espana/2026-12-27/cayetana-alvarez-de-toledo-mesa-del-congreso-presidenta_4494428/",
-       "publishedAt": "2026-12-27T10:41:00Z"
+       "source": "CBS News",
+       "lang": "en",
+       "title": "U.S. lawmakers warn Trump against military action in Cuba",
+       "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+       "publishedAt": "2026-12-27T03:04:37Z"
       },
       {
-       "source": "20minutos",
-       "lang": "es",
-       "title": "Feijóo pide a los partidos que no irán a la ronda del Rey que rectifiquen: \"No pueden disfrazar de rebeldía lo que es mala educación\"",
-       "url": "https://www.20minutos.es/nacional/feijoo-pide-rectificar-los-partidos-que-no-iran-ronda-rey-no-pueden-disfrazar-rebeldia-que-es-mala-educacion_7078022_0.html",
-       "publishedAt": "2026-12-27T10:49:44Z"
+       "source": "The Irish Times",
+       "lang": "en",
+       "title": "Backlash from US lawmakers after Trump hints at imminent attack on Cuba",
+       "url": "https://www.irishtimes.com/world/us/2026/12/27/backlash-from-us-lawmakers-after-trump-hints-at-imminent-attack-on-cuba/",
+       "publishedAt": "2026-12-27T09:39:41Z"
       },
       {
-       "source": "El Mundo",
-       "lang": "es",
-       "title": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
-       "url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html",
-       "publishedAt": "2026-12-27T11:06:39Z"
+       "source": "NBC News",
+       "lang": "en",
+       "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+       "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+       "publishedAt": "2026-12-27T10:23:45Z"
       },
       {
-       "source": "ABC",
-       "lang": "es",
-       "title": "Feijóo insta a los grupos nacionalistas que se replanteen el plantón al Rey: «En realidad es mala educación»",
-       "url": "https://www.abc.es/espana/feijoo-insta-grupos-nacionalistas-replanteen-planton-rey-20261227130005-nt.html",
-       "publishedAt": "2026-12-27T12:10:19Z"
+       "source": "Al Jazeera",
+       "lang": "en",
+       "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+       "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+       "publishedAt": "2026-12-27T12:13:07Z"
       }
      ],
      "topic": "politica",
-     "id": "mundo-25",
+     "id": "mundo-26",
      "mundoGeneral": false,
      "mundoRegions": [
-      "europa"
+      "latam"
      ],
      "chips": [
       {
-       "id": "europa",
-       "label": "Europa"
+       "id": "latam",
+       "label": "Latinoamérica"
       }
      ],
-     "lastArticle": "2026-12-27T12:10:19Z",
-     "fresh": "nuevo",
-     "firstShown": "2026-12-27T12:24:21Z",
-     "stale": false,
-     "narrKind": "extracto",
-     "narrEs": "Según Europa Press, el presidente del PP, Alberto Núñez Feijóo, ha pedido a los grupos parlamentarios que han comunicado que no asistirán a la ronda de contactos iniciada por el Rey que \"reconsideren su posición\", y ha defendido que \"es compatible la discrepancia ideológica con el respeto\". El Confidencial informa: ERC, Junts, EH Bildu, BNG y Adelante Andalucía declinan acudir a la Zarzuela.",
-     "narrNEs": 2
+     "lastArticle": "2026-12-27T12:13:07Z",
+     "fresh": "sigue",
+     "firstShown": "2026-12-26T21:17:20Z",
+     "stale": false
     },
     {
      "headline": "Wave of US military aircraft positioning near Cuba: analysis",
@@ -12750,7 +12772,7 @@
        "publishedAt": "2026-12-27T11:31:08Z"
       }
      ],
-     "id": "mundo-26",
+     "id": "mundo-27",
      "mundoGeneral": false,
      "mundoRegions": [
       "latam"
@@ -12762,12 +12784,91 @@
       }
      ],
      "lastArticle": "2026-12-27T11:31:08Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
      "narrEn": "According to South China Morning Post, the US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone’s throw from Cuba, over the last day, a review of flight data showed on Saturday. According to ABC News (Australia), the movements came as speculation grew that the US could launch an operation to oust the communist Cuban government. The Citizen (Sudáfrica) reports: Cuban President Miguel Díaz-Canel declared Saturday that his country will not surrender in the face of US aggression.",
      "narrNEn": 3
+    },
+    {
+     "headline": "Serbia celebra elecciones presidenciales marcadas por el movimiento estudiantil y la reciente tragedia en Baric",
+     "headlineLang": "es",
+     "headlineEs": "Serbia celebra elecciones presidenciales marcadas por el movimiento estudiantil y la reciente tragedia en Baric",
+     "headlineEn": null,
+     "summaryEs": "El académico Radomir Saicić lidera la candidatura del movimiento estudiantil tras la caída del Gobierno de Aleksandar Vucić. Los comicios se desarrollan en medio de las consecuencias de las explosiones en la fábrica Prva Iskra, que dejaron 20 fallecidos y más de 1.700 heridos.",
+     "summaryEsSource": "La Tercera (Chile)",
+     "summaryEn": null,
+     "summaryEnSource": null,
+     "outlets": 5,
+     "outletNames": [
+      "ABC",
+      "El País",
+      "Euronews",
+      "La Tercera (Chile)",
+      "RFI"
+     ],
+     "languages": [
+      "es"
+     ],
+     "firstSeen": "2026-12-26T15:18:43Z",
+     "lastSeen": "2026-12-27T12:18:44Z",
+     "sources": [
+      {
+       "source": "Euronews Español",
+       "lang": "es",
+       "title": "Serbia celebra elecciones presidenciales tras la explosión en Baric y en medio de la ola de cambio",
+       "url": "https://es.euronews.com/2026/12/26/serbia-celebra-elecciones-presidenciales-tras-la-explosion-en-baric-y-en-medio-de-la-ola-d",
+       "publishedAt": "2026-12-26T15:18:43Z"
+      },
+      {
+       "source": "RFI Español",
+       "lang": "es",
+       "title": "Serbia elige presidente tras la mortífera explosión y ola de cambio en las legislativas",
+       "url": "https://www.rfi.fr/es/europa/20261226-serbia-elige-presidente-tras-la-mort%C3%ADfera-explosi%C3%B3n-y-ola-de-cambio-en-las-legislativas",
+       "publishedAt": "2026-12-26T15:44:13Z"
+      },
+      {
+       "source": "El País",
+       "lang": "es",
+       "title": "La Lista Estudiantil parte como favorita en las elecciones presidenciales de Serbia",
+       "url": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html",
+       "publishedAt": "2026-12-27T04:45:01Z"
+      },
+      {
+       "source": "La Tercera (Chile)",
+       "lang": "es",
+       "title": "Serbia celebra elecciones presidenciales marcadas por el movimiento estudiantil y la reciente tragedia en Baric",
+       "url": "https://www.latercera.com/mundo/noticia/serbia-celebra-elecciones-presidenciales-marcadas-por-el-movimiento-estudiantil-y-la-reciente-tragedia-en-baric/",
+       "publishedAt": "2026-12-27T11:45:03Z"
+      },
+      {
+       "source": "ABC",
+       "lang": "es",
+       "title": "Serbia vota en unas presidenciales con los líderes del movimiento estudiantil como favoritos",
+       "url": "https://www.abc.es/internacional/serbia-vota-presidenciales-lideres-movimiento-universitario-favoritos-20261227105145-nt.html",
+       "publishedAt": "2026-12-27T12:18:44Z"
+      }
+     ],
+     "topic": "sucesos",
+     "id": "mundo-36",
+     "mundoGeneral": false,
+     "mundoRegions": [
+      "europa"
+     ],
+     "chips": [
+      {
+       "id": "europa",
+       "label": "Europa"
+      }
+     ],
+     "lastArticle": "2026-12-27T12:18:44Z",
+     "fresh": "sigue",
+     "firstShown": "2026-12-27T03:25:30Z",
+     "stale": false,
+     "narrKind": "extracto",
+     "narrEs": "RFI Español informa: Serbia celebra este domingo elecciones a la presidencia, bajo sombra de la reciente explosión devastadora en una fábrica de armamento, que conmocionó al país y paralizó prácticamente la campaña electoral y luego de los comicios parlamentarios de octubre que dieron la mayoría al movimiento liderado por los estudiantes. De acuerdo con La Tercera (Chile), el académico Radomir Saicić lidera la candidatura del movimiento estudiantil tras la caída del Gobierno de Aleksandar Vucić. Según Euronews Español, el partido del presidente saliente Aleksandar Vučić se ha retirado de la carrera, denunciando \"terror revolucionario\" ante una ola de detenciones e investigaciones por corrupción.",
+     "narrNEs": 3
     },
     {
      "headline": "Nine women killed in crowd crush before French rapper's show in Cameroon",
@@ -12844,7 +12945,7 @@
       }
      ],
      "topic": "sucesos",
-     "id": "mundo-27",
+     "id": "mundo-28",
      "mundoGeneral": false,
      "mundoRegions": [
       "africa"
@@ -13097,7 +13198,7 @@
        "publishedAt": "2026-12-27T10:52:00Z"
       }
      ],
-     "id": "mundo-28",
+     "id": "mundo-29",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -13310,7 +13411,7 @@
       }
      ],
      "topic": "sucesos",
-     "id": "mundo-39",
+     "id": "mundo-41",
      "mundoGeneral": false,
      "mundoRegions": [
       "europa"
@@ -13322,7 +13423,7 @@
       }
      ],
      "lastArticle": "2026-12-27T12:13:19Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -13653,7 +13754,7 @@
        "publishedAt": "2026-12-27T09:10:41Z"
       }
      ],
-     "id": "mundo-29",
+     "id": "mundo-30",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -13732,7 +13833,7 @@
       }
      ],
      "topic": "guerras",
-     "id": "mundo-35",
+     "id": "mundo-37",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -13749,6 +13850,68 @@
      "stale": false,
      "narrKind": "extracto",
      "narrEs": "Según El País, el asesinato de Bilal Abu Issa es el de mayor entidad contra la milicia libanesa en un año. De acuerdo con RFI Español, el ejército israelí llevó a cabo este domingo al menos un ataque en el este del Líbano, tras haber ordenado a los habitantes de una zona de la localidad de Nabi Chit, cerca de la frontera con Siria, que evacuaran sus viviendas.",
+     "narrNEs": 2
+    },
+    {
+     "headline": "Asuetos y feriados del 2027 en Guatemala: estas son las fechas de descanso y los fines de semana largos del año",
+     "headlineLang": "es",
+     "headlineEs": "Asuetos y feriados del 2027 en Guatemala: estas son las fechas de descanso y los fines de semana largos del año",
+     "headlineEn": null,
+     "summaryEs": "El calendario de asuetos del 2027 en Guatemala incluye fines de semana largos, descansos trasladados y fechas clave para organizar vacaciones y actividades durante el año.",
+     "summaryEsSource": "Prensa Libre",
+     "summaryEn": null,
+     "summaryEnSource": null,
+     "outlets": 3,
+     "outletNames": [
+      "La Nación (Argentina)",
+      "Prensa Libre",
+      "República (Guatemala)"
+     ],
+     "languages": [
+      "es"
+     ],
+     "firstSeen": "2026-12-26T17:41:00Z",
+     "lastSeen": "2026-12-27T12:22:35Z",
+     "sources": [
+      {
+       "source": "República (Guatemala)",
+       "lang": "es",
+       "title": "Asuetos para 2027: cuándo serán los descansos en Guatemala",
+       "url": "https://republica.com/actualidad/asuetos-para-2027-cuando-seran-los-descansos-en-guatemala-20261226114100",
+       "publishedAt": "2026-12-26T17:41:00Z"
+      },
+      {
+       "source": "Prensa Libre",
+       "lang": "es",
+       "title": "Asuetos y feriados del 2027 en Guatemala: estas son las fechas de descanso y los fines de semana largos del año",
+       "url": "https://www.prensalibre.com/vida/asuetos-y-feriados-del-2027-en-guatemala-estas-son-las-fechas-de-descanso-y-los-fines-de-semana-largos-del-ano/",
+       "publishedAt": "2026-12-26T20:57:16Z"
+      },
+      {
+       "source": "La Nación (Argentina)",
+       "lang": "es",
+       "title": "¿Feriados 2027? Qué se sabe de los fines de semana largos y las fechas inamovibles, a falta de la publicación oficial",
+       "url": "https://www.lanacion.com.ar/feriados/2026/feriados-2027-que-se-sabe-de-los-fines-de-semana-largos-y-las-fechas-inamovibles-a-falta-de-la-nid21122026/",
+       "publishedAt": "2026-12-27T12:22:35Z"
+      }
+     ],
+     "id": "mundo-46",
+     "mundoGeneral": false,
+     "mundoRegions": [
+      "centroamerica"
+     ],
+     "chips": [
+      {
+       "id": "centroamerica",
+       "label": "Centroamérica"
+      }
+     ],
+     "lastArticle": "2026-12-27T12:22:35Z",
+     "fresh": "nuevo",
+     "firstShown": "2026-12-27T12:30:44Z",
+     "stale": false,
+     "narrKind": "extracto",
+     "narrEs": "Según Prensa Libre, el calendario de asuetos del 2027 en Guatemala incluye fines de semana largos, descansos trasladados y fechas clave para organizar vacaciones y actividades durante el año. De acuerdo con República (Guatemala), el calendario contempla tres fines de semana largos y fechas que coincidirán con sábados, domingos y días entre semana.",
      "narrNEs": 2
     },
     {
@@ -13833,7 +13996,7 @@
       }
      ],
      "topic": "guerras",
-     "id": "mundo-30",
+     "id": "mundo-31",
      "mundoGeneral": false,
      "mundoRegions": [
       "africa"
@@ -13934,7 +14097,7 @@
       }
      ],
      "topic": "politica",
-     "id": "mundo-31",
+     "id": "mundo-32",
      "mundoGeneral": false,
      "mundoRegions": [
       "latam"
@@ -13996,7 +14159,7 @@
        "publishedAt": "2026-12-27T11:36:38Z"
       }
      ],
-     "id": "mundo-44",
+     "id": "mundo-47",
      "mundoGeneral": true,
      "mundoRegions": [
       "europa"
@@ -14008,7 +14171,7 @@
       }
      ],
      "lastArticle": "2026-12-27T11:36:38Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -14059,7 +14222,7 @@
       }
      ],
      "topic": "guerras",
-     "id": "mundo-45",
+     "id": "mundo-48",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -14121,7 +14284,7 @@
        "publishedAt": "2026-12-27T11:30:51Z"
       }
      ],
-     "id": "mundo-46",
+     "id": "mundo-49",
      "mundoGeneral": true,
      "mundoRegions": [
       "europa"
@@ -14133,7 +14296,7 @@
       }
      ],
      "lastArticle": "2026-12-27T11:30:51Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -14184,7 +14347,7 @@
       }
      ],
      "topic": "sucesos",
-     "id": "mundo-47",
+     "id": "mundo-50",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -14196,7 +14359,7 @@
       }
      ],
      "lastArticle": "2026-12-27T10:48:12Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -14246,7 +14409,7 @@
        "publishedAt": "2026-12-27T10:23:56Z"
       }
      ],
-     "id": "mundo-48",
+     "id": "mundo-51",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -14260,66 +14423,6 @@
      "lastArticle": "2026-12-27T10:23:56Z",
      "fresh": "sigue",
      "firstShown": "2026-12-25T21:18:28Z",
-     "stale": false
-    },
-    {
-     "headline": "Lawmakers warn against military action in Cuba",
-     "headlineLang": "en",
-     "headlineEs": null,
-     "headlineEn": "Lawmakers warn against military action in Cuba",
-     "summaryEs": null,
-     "summaryEsSource": null,
-     "summaryEn": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
-     "summaryEnSource": "CBS News",
-     "outlets": 3,
-     "outletNames": [
-      "CBS News",
-      "NBC News",
-      "USA Today"
-     ],
-     "languages": [
-      "en"
-     ],
-     "firstSeen": "2026-12-26T19:41:00Z",
-     "lastSeen": "2026-12-27T10:23:45Z",
-     "sources": [
-      {
-       "source": "USA Today",
-       "lang": "en",
-       "title": "Lawmakers warn against military action in Cuba",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkpJeVBGa1VGeWF2VkNMNksxeUFJMkppZnZSY2pRWFVEUlgyVjJKLVZNX3RJSHltRWdKdWoyemVEMHNOanZXOTlDcGdVSEVGWmJIRDdmMkpVbjVDVGw1WlB4TVhNdV9nQkw3bFgyYUtFWXRkY2ZOcEdhS3VlelpJSlpOVXhaa0szUjB6bGZmcWM1eS1VOU4ydzRQRmFkX1VfNmdJYkhn?oc=5",
-       "publishedAt": "2026-12-26T19:41:00Z"
-      },
-      {
-       "source": "CBS News",
-       "lang": "en",
-       "title": "U.S. lawmakers warn Trump against military action in Cuba",
-       "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-       "publishedAt": "2026-12-27T03:04:37Z"
-      },
-      {
-       "source": "NBC News",
-       "lang": "en",
-       "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-       "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
-       "publishedAt": "2026-12-27T10:23:45Z"
-      }
-     ],
-     "topic": "politica",
-     "id": "mundo-49",
-     "mundoGeneral": false,
-     "mundoRegions": [
-      "latam"
-     ],
-     "chips": [
-      {
-       "id": "latam",
-       "label": "Latinoamérica"
-      }
-     ],
-     "lastArticle": "2026-12-27T10:23:45Z",
-     "fresh": "sigue",
-     "firstShown": "2026-12-26T21:17:20Z",
      "stale": false
     },
     {
@@ -14365,7 +14468,7 @@
        "publishedAt": "2026-12-27T09:58:45Z"
       }
      ],
-     "id": "mundo-50",
+     "id": "mundo-52",
      "mundoGeneral": false,
      "mundoRegions": [
       "africa"
@@ -14377,7 +14480,7 @@
       }
      ],
      "lastArticle": "2026-12-27T09:58:45Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -14432,7 +14535,7 @@
        "publishedAt": "2026-12-27T07:55:03Z"
       }
      ],
-     "id": "mundo-40",
+     "id": "mundo-42",
      "mundoGeneral": false,
      "mundoRegions": [
       "oceania"
@@ -14494,7 +14597,7 @@
        "publishedAt": "2026-12-27T09:18:41Z"
       }
      ],
-     "id": "mundo-51",
+     "id": "mundo-53",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -14506,7 +14609,7 @@
       }
      ],
      "lastArticle": "2026-12-27T09:18:41Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -14787,7 +14890,7 @@
       }
      ],
      "topic": "guerras",
-     "id": "mundo-9",
+     "id": "mundo-8",
      "mundoGeneral": false,
      "mundoRegions": [
       "europa"
@@ -14850,7 +14953,7 @@
       }
      ],
      "topic": "guerras",
-     "id": "mundo-52",
+     "id": "mundo-54",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -14929,7 +15032,7 @@
       }
      ],
      "topic": "politica",
-     "id": "mundo-36",
+     "id": "mundo-38",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -15006,7 +15109,7 @@
       }
      ],
      "topic": "politica",
-     "id": "mundo-53",
+     "id": "mundo-55",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -15076,7 +15179,7 @@
       }
      ],
      "topic": "guerras",
-     "id": "mundo-54",
+     "id": "mundo-56",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -15163,7 +15266,7 @@
       }
      ],
      "topic": "guerras",
-     "id": "mundo-32",
+     "id": "mundo-33",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -15226,7 +15329,7 @@
       }
      ],
      "topic": "politica",
-     "id": "mundo-55",
+     "id": "mundo-57",
      "mundoGeneral": false,
      "mundoRegions": [
       "latam"
@@ -15288,7 +15391,7 @@
        "publishedAt": "2026-12-27T03:39:38Z"
       }
      ],
-     "id": "mundo-56",
+     "id": "mundo-58",
      "mundoGeneral": false,
      "mundoRegions": [
       "centroamerica"
@@ -15480,7 +15583,7 @@
        "publishedAt": "2026-12-26T23:01:29Z"
       }
      ],
-     "id": "mundo-33",
+     "id": "mundo-34",
      "mundoGeneral": true,
      "mundoRegions": [
       "latam"
@@ -15779,7 +15882,7 @@
        "publishedAt": "2026-12-27T00:12:59Z"
       }
      ],
-     "id": "mundo-41",
+     "id": "mundo-43",
      "mundoGeneral": false,
      "mundoRegions": [
       "latam"
@@ -15934,7 +16037,7 @@
       }
      ],
      "topic": "guerras",
-     "id": "mundo-24",
+     "id": "mundo-25",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -16027,7 +16130,7 @@
       }
      ],
      "topic": "sucesos",
-     "id": "mundo-37",
+     "id": "mundo-39",
      "mundoGeneral": false,
      "mundoRegions": [
       "centroamerica"
@@ -16106,7 +16209,7 @@
       }
      ],
      "topic": "guerras",
-     "id": "mundo-38",
+     "id": "mundo-40",
      "mundoGeneral": false,
      "mundoRegions": [
       "europa"
@@ -16168,7 +16271,7 @@
        "publishedAt": "2026-12-26T23:30:51Z"
       }
      ],
-     "id": "mundo-57",
+     "id": "mundo-59",
      "mundoGeneral": true,
      "mundoRegions": [],
      "chips": [],
@@ -16239,7 +16342,7 @@
       }
      ],
      "topic": "sucesos",
-     "id": "mundo-42",
+     "id": "mundo-44",
      "mundoGeneral": false,
      "mundoRegions": [
       "africa"
@@ -16419,7 +16522,7 @@
        "publishedAt": "2026-12-26T21:24:09Z"
       }
      ],
-     "id": "mundo-58",
+     "id": "mundo-60",
      "mundoGeneral": true,
      "mundoRegions": [],
      "chips": [],
@@ -16475,7 +16578,7 @@
       }
      ],
      "topic": "sucesos",
-     "id": "mundo-59",
+     "id": "mundo-61",
      "mundoGeneral": false,
      "mundoRegions": [
       "latam"
@@ -16538,7 +16641,7 @@
       }
      ],
      "topic": "sucesos",
-     "id": "mundo-60",
+     "id": "mundo-62",
      "mundoGeneral": false,
      "mundoRegions": [
       "latam"
@@ -16597,7 +16700,7 @@
        "publishedAt": "2026-12-26T17:46:58Z"
       }
      ],
-     "id": "mundo-61",
+     "id": "mundo-63",
      "mundoGeneral": false,
      "mundoRegions": [
       "europa"
@@ -16657,7 +16760,7 @@
       }
      ],
      "topic": "politica",
-     "id": "mundo-62",
+     "id": "mundo-64",
      "mundoGeneral": false,
      "mundoRegions": [
       "latam"
@@ -16719,7 +16822,7 @@
        "publishedAt": "2026-12-26T16:27:07Z"
       }
      ],
-     "id": "mundo-63",
+     "id": "mundo-65",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -16781,7 +16884,7 @@
        "publishedAt": "2026-12-26T15:53:42Z"
       }
      ],
-     "id": "mundo-64",
+     "id": "mundo-66",
      "mundoGeneral": true,
      "mundoRegions": [],
      "chips": [],
@@ -16836,7 +16939,7 @@
        "publishedAt": "2026-12-26T15:29:07Z"
       }
      ],
-     "id": "mundo-65",
+     "id": "mundo-67",
      "mundoGeneral": true,
      "mundoRegions": [],
      "chips": [],
@@ -16889,7 +16992,7 @@
       }
      ],
      "topic": "politica",
-     "id": "mundo-66",
+     "id": "mundo-68",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -16949,7 +17052,7 @@
       }
      ],
      "topic": "politica",
-     "id": "mundo-67",
+     "id": "mundo-69",
      "mundoGeneral": false,
      "mundoRegions": [
       "asia"
@@ -17150,7 +17253,7 @@
       }
      ],
      "topic": "sucesos",
-     "id": "mundo-34",
+     "id": "mundo-35",
      "mundoGeneral": false,
      "mundoRegions": [
       "sudamerica"
@@ -17220,7 +17323,7 @@
        "publishedAt": "2026-12-26T07:00:02Z"
       }
      ],
-     "id": "mundo-68",
+     "id": "mundo-70",
      "mundoGeneral": true,
      "mundoRegions": [],
      "chips": [],
@@ -17288,7 +17391,7 @@
        "publishedAt": "2026-12-25T23:57:42Z"
       }
      ],
-     "id": "mundo-43",
+     "id": "mundo-45",
      "mundoGeneral": false,
      "mundoRegions": [
       "latam"
@@ -17348,7 +17451,7 @@
       }
      ],
      "topic": "guerras",
-     "id": "mundo-69",
+     "id": "mundo-71",
      "mundoGeneral": false,
      "mundoRegions": [
       "europa"
@@ -17408,7 +17511,7 @@
       }
      ],
      "topic": "guerras",
-     "id": "mundo-70",
+     "id": "mundo-72",
      "mundoGeneral": false,
      "mundoRegions": [
       "europa"
@@ -17468,7 +17571,7 @@
       }
      ],
      "topic": "sucesos",
-     "id": "mundo-71",
+     "id": "mundo-73",
      "mundoGeneral": false,
      "mundoRegions": [
       "africa"
@@ -17497,7 +17600,7 @@
     {
      "id": "centroamerica",
      "label": "Centroamérica",
-     "count": 2
+     "count": 3
     },
     {
      "id": "latam",
@@ -17512,7 +17615,7 @@
     {
      "id": "europa",
      "label": "Europa",
-     "count": 14
+     "count": 15
     },
     {
      "id": "asia",
@@ -17761,7 +17864,7 @@
       }
      ],
      "lastArticle": "2026-12-27T11:55:37Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -17883,6 +17986,80 @@
      "narrKind": "extracto",
      "narrEn": "Dawn reports: A helicopter crashed in eastern Nepal on Sunday, killing all four people aboard including the pilot, police said. According to CNA, the helicopter, operated by the private Simrik Air, was heading to a hydropower plant in Dolakha district from the capital Kathmandu when it crashed. South China Morning Post reports: Nepal has a woeful track record on aviation safety and the Himalayan republic has suffered a spate of deadly light plane and helicopter crashes over the decades. NDTV reports: Nepal Police said the helicopter was flying from the Lamabagar area of Bigu Rural Municipality.",
      "narrNEn": 4
+    },
+    {
+     "headline": "Serbia celebra elecciones presidenciales marcadas por el movimiento estudiantil y la reciente tragedia en Baric",
+     "headlineLang": "es",
+     "headlineEs": "Serbia celebra elecciones presidenciales marcadas por el movimiento estudiantil y la reciente tragedia en Baric",
+     "headlineEn": null,
+     "summaryEs": "El académico Radomir Saicić lidera la candidatura del movimiento estudiantil tras la caída del Gobierno de Aleksandar Vucić. Los comicios se desarrollan en medio de las consecuencias de las explosiones en la fábrica Prva Iskra, que dejaron 20 fallecidos y más de 1.700 heridos.",
+     "summaryEsSource": "La Tercera (Chile)",
+     "summaryEn": null,
+     "summaryEnSource": null,
+     "outlets": 5,
+     "outletNames": [
+      "ABC",
+      "El País",
+      "Euronews",
+      "La Tercera (Chile)",
+      "RFI"
+     ],
+     "languages": [
+      "es"
+     ],
+     "firstSeen": "2026-12-26T15:18:43Z",
+     "lastSeen": "2026-12-27T12:18:44Z",
+     "sources": [
+      {
+       "source": "Euronews Español",
+       "lang": "es",
+       "title": "Serbia celebra elecciones presidenciales tras la explosión en Baric y en medio de la ola de cambio",
+       "url": "https://es.euronews.com/2026/12/26/serbia-celebra-elecciones-presidenciales-tras-la-explosion-en-baric-y-en-medio-de-la-ola-d",
+       "publishedAt": "2026-12-26T15:18:43Z"
+      },
+      {
+       "source": "RFI Español",
+       "lang": "es",
+       "title": "Serbia elige presidente tras la mortífera explosión y ola de cambio en las legislativas",
+       "url": "https://www.rfi.fr/es/europa/20261226-serbia-elige-presidente-tras-la-mort%C3%ADfera-explosi%C3%B3n-y-ola-de-cambio-en-las-legislativas",
+       "publishedAt": "2026-12-26T15:44:13Z"
+      },
+      {
+       "source": "El País",
+       "lang": "es",
+       "title": "La Lista Estudiantil parte como favorita en las elecciones presidenciales de Serbia",
+       "url": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html",
+       "publishedAt": "2026-12-27T04:45:01Z"
+      },
+      {
+       "source": "La Tercera (Chile)",
+       "lang": "es",
+       "title": "Serbia celebra elecciones presidenciales marcadas por el movimiento estudiantil y la reciente tragedia en Baric",
+       "url": "https://www.latercera.com/mundo/noticia/serbia-celebra-elecciones-presidenciales-marcadas-por-el-movimiento-estudiantil-y-la-reciente-tragedia-en-baric/",
+       "publishedAt": "2026-12-27T11:45:03Z"
+      },
+      {
+       "source": "ABC",
+       "lang": "es",
+       "title": "Serbia vota en unas presidenciales con los líderes del movimiento estudiantil como favoritos",
+       "url": "https://www.abc.es/internacional/serbia-vota-presidenciales-lideres-movimiento-universitario-favoritos-20261227105145-nt.html",
+       "publishedAt": "2026-12-27T12:18:44Z"
+      }
+     ],
+     "id": "sucesos-10",
+     "chips": [
+      {
+       "id": "europa",
+       "label": "Europa"
+      }
+     ],
+     "lastArticle": "2026-12-27T12:18:44Z",
+     "fresh": "nuevo",
+     "firstShown": "2026-12-27T12:30:44Z",
+     "stale": false,
+     "narrKind": "extracto",
+     "narrEs": "RFI Español informa: Serbia celebra este domingo elecciones a la presidencia, bajo sombra de la reciente explosión devastadora en una fábrica de armamento, que conmocionó al país y paralizó prácticamente la campaña electoral y luego de los comicios parlamentarios de octubre que dieron la mayoría al movimiento liderado por los estudiantes. De acuerdo con La Tercera (Chile), el académico Radomir Saicić lidera la candidatura del movimiento estudiantil tras la caída del Gobierno de Aleksandar Vucić. Según Euronews Español, el partido del presidente saliente Aleksandar Vučić se ha retirado de la carrera, denunciando \"terror revolucionario\" ante una ola de detenciones e investigaciones por corrupción.",
+     "narrNEs": 3
     },
     {
      "headline": "Nine women killed in crowd crush before French rapper's show in Cameroon",
@@ -18169,9 +18346,9 @@
        "publishedAt": "2026-12-27T11:13:29Z"
       }
      ],
-     "id": "sucesos-10",
+     "id": "sucesos-11",
      "lastArticle": "2026-12-27T11:13:29Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -18229,9 +18406,9 @@
        "publishedAt": "2026-12-27T12:13:19Z"
       }
      ],
-     "id": "sucesos-12",
+     "id": "sucesos-13",
      "lastArticle": "2026-12-27T12:13:19Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -18258,7 +18435,7 @@
       "es"
      ],
      "firstSeen": "2026-12-27T09:17:26Z",
-     "lastSeen": "2026-12-27T11:56:37Z",
+     "lastSeen": "2026-12-27T12:10:42Z",
      "sources": [
       {
        "source": "La Vanguardia",
@@ -18275,23 +18452,23 @@
        "publishedAt": "2026-12-27T10:31:26Z"
       },
       {
-       "source": "ABC",
-       "lang": "es",
-       "title": "Muere la pianista Rosa Capilla tras ser asaltada en la calle el día de Navidad",
-       "url": "https://www.abc.es/espana/cataluna/muere-pianista-rosa-capilla-tras-asaltada-calle-20261227123306-nt.html",
-       "publishedAt": "2026-12-27T11:42:47Z"
-      },
-      {
        "source": "20minutos",
        "lang": "es",
        "title": "Muere la pianista Rosa Capilla tras ser asaltada en plena calle el día de Navidad en Vilassar de Mar",
        "url": "https://www.20minutos.es/cataluna/barcelona/muere-pianista-rosa-capilla-93-anos-tras-ser-asaltada-plena-calle-dia-navidad-vilassar-mar_7078040_0.html",
        "publishedAt": "2026-12-27T11:56:37Z"
+      },
+      {
+       "source": "ABC",
+       "lang": "es",
+       "title": "Muere la pianista Rosa Capilla tras ser asaltada en la calle el día de Navidad",
+       "url": "https://www.abc.es/espana/cataluna/muere-pianista-rosa-capilla-tras-asaltada-calle-20261227123306-nt.html",
+       "publishedAt": "2026-12-27T12:10:42Z"
       }
      ],
-     "id": "sucesos-13",
-     "lastArticle": "2026-12-27T11:56:37Z",
-     "fresh": "nuevo",
+     "id": "sucesos-14",
+     "lastArticle": "2026-12-27T12:10:42Z",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -18341,7 +18518,7 @@
        "publishedAt": "2026-12-27T10:48:12Z"
       }
      ],
-     "id": "sucesos-18",
+     "id": "sucesos-19",
      "chips": [
       {
        "id": "asia",
@@ -18349,7 +18526,7 @@
       }
      ],
      "lastArticle": "2026-12-27T10:48:12Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -18399,9 +18576,9 @@
        "publishedAt": "2026-12-27T10:27:22Z"
       }
      ],
-     "id": "sucesos-19",
+     "id": "sucesos-20",
      "lastArticle": "2026-12-27T10:27:22Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -18907,7 +19084,7 @@
        "publishedAt": "2026-12-27T01:16:59Z"
       }
      ],
-     "id": "sucesos-20",
+     "id": "sucesos-21",
      "lastArticle": "2026-12-27T01:16:59Z",
      "fresh": "sigue",
      "firstShown": "2026-12-25T18:12:56Z",
@@ -18989,7 +19166,7 @@
        "publishedAt": "2026-12-26T22:34:42Z"
       }
      ],
-     "id": "sucesos-11",
+     "id": "sucesos-12",
      "chips": [
       {
        "id": "centroamerica",
@@ -19047,7 +19224,7 @@
        "publishedAt": "2026-12-27T00:48:08Z"
       }
      ],
-     "id": "sucesos-21",
+     "id": "sucesos-22",
      "chips": [
       {
        "id": "costarica",
@@ -19105,7 +19282,7 @@
        "publishedAt": "2026-12-27T00:11:41Z"
       }
      ],
-     "id": "sucesos-22",
+     "id": "sucesos-23",
      "lastArticle": "2026-12-27T00:11:41Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T00:23:24Z",
@@ -19183,7 +19360,7 @@
        "publishedAt": "2026-12-26T22:18:35Z"
       }
      ],
-     "id": "sucesos-14",
+     "id": "sucesos-15",
      "chips": [
       {
        "id": "costarica",
@@ -19253,7 +19430,7 @@
        "publishedAt": "2026-12-26T21:18:00Z"
       }
      ],
-     "id": "sucesos-15",
+     "id": "sucesos-16",
      "chips": [
       {
        "id": "africa",
@@ -19311,7 +19488,7 @@
        "publishedAt": "2026-12-26T21:01:32Z"
       }
      ],
-     "id": "sucesos-23",
+     "id": "sucesos-24",
      "chips": [
       {
        "id": "latam",
@@ -19392,7 +19569,7 @@
        "publishedAt": "2026-12-26T18:10:26Z"
       }
      ],
-     "id": "sucesos-16",
+     "id": "sucesos-17",
      "chips": [
       {
        "id": "costarica",
@@ -19447,7 +19624,7 @@
        "publishedAt": "2026-12-26T18:22:36Z"
       }
      ],
-     "id": "sucesos-24",
+     "id": "sucesos-25",
      "chips": [
       {
        "id": "latam",
@@ -19510,7 +19687,7 @@
        "publishedAt": "2026-12-26T16:05:54Z"
       }
      ],
-     "id": "sucesos-17",
+     "id": "sucesos-18",
      "chips": [
       {
        "id": "costarica",
@@ -19650,7 +19827,7 @@
        "publishedAt": "2026-12-25T20:23:39Z"
       }
      ],
-     "id": "sucesos-25",
+     "id": "sucesos-26",
      "chips": [
       {
        "id": "africa",
@@ -19707,7 +19884,7 @@
       "en"
      ],
      "firstSeen": "2026-12-26T12:59:00Z",
-     "lastSeen": "2026-12-27T11:46:28Z",
+     "lastSeen": "2026-12-27T12:29:32Z",
      "sources": [
       {
        "source": "The Times of Israel",
@@ -19885,13 +20062,6 @@
        "publishedAt": "2026-12-27T06:31:54Z"
       },
       {
-       "source": "BBC",
-       "lang": "en",
-       "title": "Hezbollah's top military commander killed in Israeli air strike",
-       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-       "publishedAt": "2026-12-27T06:48:17Z"
-      },
-      {
        "source": "Euronews",
        "lang": "en",
        "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
@@ -19946,6 +20116,13 @@
        "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
        "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military",
        "publishedAt": "2026-12-27T11:46:28Z"
+      },
+      {
+       "source": "BBC",
+       "lang": "en",
+       "title": "Hezbollah's top military commander killed in Israeli air strike",
+       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+       "publishedAt": "2026-12-27T12:29:32Z"
       }
      ],
      "id": "guerras-1",
@@ -19955,7 +20132,7 @@
        "label": "Asia"
       }
      ],
-     "lastArticle": "2026-12-27T11:46:28Z",
+     "lastArticle": "2026-12-27T12:29:32Z",
      "fresh": "sigue",
      "firstShown": "2026-12-26T21:17:20Z",
      "stale": false,
@@ -20167,7 +20344,7 @@
       }
      ],
      "lastArticle": "2026-12-27T12:05:06Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -21967,6 +22144,53 @@
    "maxOutlets": 2,
    "stories": [
     {
+     "headline": "Los grandes almacenes BHV de París cierran tras 170 años y dejan 650 empleos en el aire",
+     "headlineLang": "es",
+     "headlineEs": "Los grandes almacenes BHV de París cierran tras 170 años y dejan 650 empleos en el aire",
+     "headlineEn": null,
+     "summaryEs": "El fallido acuerdo con la firma china Shein provocó un boicot comercial y agravó la crisis financiera de la histórica enseña, que acumula un pasivo de 120 millones de euros Leer",
+     "summaryEsSource": "El Mundo",
+     "summaryEn": null,
+     "summaryEnSource": null,
+     "outlets": 2,
+     "outletNames": [
+      "ABC Color (Paraguay)",
+      "El Mundo"
+     ],
+     "languages": [
+      "es"
+     ],
+     "firstSeen": "2026-12-27T12:15:17Z",
+     "lastSeen": "2026-12-27T12:23:20Z",
+     "sources": [
+      {
+       "source": "ABC Color (Paraguay)",
+       "lang": "es",
+       "title": "Tras 170 años, los grandes almacenes BHV de París cierran y dejan en el aire 650 empleos",
+       "url": "https://www.abc.com.py/internacionales/2026/12/27/tras-170-anos-los-grandes-almacenes-bhv-de-paris-cierran-y-dejan-en-el-aire-650-empleos/",
+       "publishedAt": "2026-12-27T12:15:17Z"
+      },
+      {
+       "source": "El Mundo",
+       "lang": "es",
+       "title": "Los grandes almacenes BHV de París cierran tras 170 años y dejan 650 empleos en el aire",
+       "url": "https://www.elmundo.es/economia/empresas/2026/12/27/6b3101d5e9cf4a23348b4576.html",
+       "publishedAt": "2026-12-27T12:23:20Z"
+      }
+     ],
+     "chips": [
+      {
+       "id": "europa",
+       "label": "Europa"
+      }
+     ],
+     "id": "posibles-1",
+     "lastArticle": "2026-12-27T12:23:20Z",
+     "fresh": "nuevo",
+     "firstShown": "2026-12-27T12:30:44Z",
+     "stale": false
+    },
+    {
      "headline": "El CAF anunció un desembolso de USD 185 millones para contrarrestar los daños provocados por El Niño en Ecuador",
      "headlineLang": "es",
      "headlineEs": "El CAF anunció un desembolso de USD 185 millones para contrarrestar los daños provocados por El Niño en Ecuador",
@@ -22007,7 +22231,7 @@
        "label": "Sudamérica"
       }
      ],
-     "id": "posibles-1",
+     "id": "posibles-2",
      "lastArticle": "2026-12-27T12:22:45Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T06:18:36Z",
@@ -22068,7 +22292,7 @@
        "label": "Sudamérica"
       }
      ],
-     "id": "posibles-2",
+     "id": "posibles-3",
      "lastArticle": "2026-12-27T12:00:00Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T03:53:18Z",
@@ -22115,7 +22339,7 @@
        "label": "Sudamérica"
       }
      ],
-     "id": "posibles-3",
+     "id": "posibles-4",
      "lastArticle": "2026-12-27T11:59:47Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T06:18:36Z",
@@ -22162,9 +22386,9 @@
        "label": "Asia"
       }
      ],
-     "id": "posibles-4",
+     "id": "posibles-5",
      "lastArticle": "2026-12-27T11:57:00Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -22209,9 +22433,9 @@
        "label": "Asia"
       }
      ],
-     "id": "posibles-5",
+     "id": "posibles-6",
      "lastArticle": "2026-12-27T11:38:48Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -22260,9 +22484,9 @@
        "label": "Política"
       }
      ],
-     "id": "posibles-6",
+     "id": "posibles-7",
      "lastArticle": "2026-12-27T11:21:35Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -22311,9 +22535,9 @@
        "label": "Política"
       }
      ],
-     "id": "posibles-7",
+     "id": "posibles-8",
      "lastArticle": "2026-12-27T11:17:05Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -22361,9 +22585,9 @@
        "label": "Costa Rica"
       }
      ],
-     "id": "posibles-8",
+     "id": "posibles-9",
      "lastArticle": "2026-12-27T11:01:28Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -22408,9 +22632,9 @@
        "label": "Mundo"
       }
      ],
-     "id": "posibles-9",
+     "id": "posibles-10",
      "lastArticle": "2026-12-27T10:53:33Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -22455,9 +22679,9 @@
        "label": "Europa"
       }
      ],
-     "id": "posibles-10",
+     "id": "posibles-11",
      "lastArticle": "2026-12-27T10:47:59Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -22509,7 +22733,7 @@
        "label": "Latinoamérica"
       }
      ],
-     "id": "posibles-11",
+     "id": "posibles-12",
      "lastArticle": "2026-12-27T10:37:51Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T06:18:36Z",
@@ -22556,9 +22780,9 @@
        "label": "Asia"
       }
      ],
-     "id": "posibles-12",
+     "id": "posibles-13",
      "lastArticle": "2026-12-27T10:35:14Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -22606,9 +22830,9 @@
        "label": "Australia y Oceanía"
       }
      ],
-     "id": "posibles-13",
+     "id": "posibles-14",
      "lastArticle": "2026-12-27T10:24:37Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -22656,9 +22880,9 @@
        "label": "Asia"
       }
      ],
-     "id": "posibles-14",
+     "id": "posibles-15",
      "lastArticle": "2026-12-27T10:05:29Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -22706,9 +22930,9 @@
        "label": "Europa"
       }
      ],
-     "id": "posibles-15",
+     "id": "posibles-16",
      "lastArticle": "2026-12-27T10:04:47Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -22760,9 +22984,9 @@
        "label": "Política"
       }
      ],
-     "id": "posibles-16",
+     "id": "posibles-17",
      "lastArticle": "2026-12-27T09:52:58Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -22807,61 +23031,14 @@
        "label": "Asia"
       }
      ],
-     "id": "posibles-17",
+     "id": "posibles-18",
      "lastArticle": "2026-12-27T09:48:26Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
      "narrEn": "According to The Straits Times, blizzards and heavy snow disrupt holiday travel, with further snowfall forecast through the weekend. South China Morning Post reports: Hong Kong tour groups and travellers are pressing ahead with white Christmas holidays in Hokkaido even as severe blizzards and heavy snow wreak havoc on the Japanese tourist hotspot.",
      "narrNEn": 2
-    },
-    {
-     "headline": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
-     "headlineLang": "en",
-     "headlineEs": null,
-     "headlineEn": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
-     "summaryEs": null,
-     "summaryEsSource": null,
-     "summaryEn": "Republicans and Democrats warn that war without congressional approval would be illegal as country poses no threat After Donald Trump hinted on Christmas Eve that US military action against Cuba could be imminent, the specter of another foreign conflict has drawn backlash from legislators in both major parties. The US has deployed hundreds of troops to Guantánamo Bay, a military base at the…",
-     "summaryEnSource": "The Guardian",
-     "outlets": 2,
-     "outletNames": [
-      "The Guardian",
-      "The Irish Times"
-     ],
-     "languages": [
-      "en"
-     ],
-     "firstSeen": "2026-12-26T22:47:40Z",
-     "lastSeen": "2026-12-27T09:39:41Z",
-     "sources": [
-      {
-       "source": "The Guardian",
-       "lang": "en",
-       "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
-       "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
-       "publishedAt": "2026-12-26T22:47:40Z"
-      },
-      {
-       "source": "The Irish Times",
-       "lang": "en",
-       "title": "Backlash from US lawmakers after Trump hints at imminent attack on Cuba",
-       "url": "https://www.irishtimes.com/world/us/2026/12/27/backlash-from-us-lawmakers-after-trump-hints-at-imminent-attack-on-cuba/",
-       "publishedAt": "2026-12-27T09:39:41Z"
-      }
-     ],
-     "chips": [
-      {
-       "id": "latam",
-       "label": "Latinoamérica"
-      }
-     ],
-     "id": "posibles-18",
-     "lastArticle": "2026-12-27T09:39:41Z",
-     "fresh": "nuevo",
-     "firstShown": "2026-12-27T12:24:21Z",
-     "stale": false
     },
     {
      "headline": "La Policía desmantela una decena de plantaciones de marihuana Alicante",
@@ -22906,7 +23083,7 @@
      ],
      "id": "posibles-19",
      "lastArticle": "2026-12-27T09:25:17Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -23007,7 +23184,7 @@
      ],
      "id": "posibles-21",
      "lastArticle": "2026-12-27T09:20:18Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false,
      "narrKind": "extracto",
@@ -23066,8 +23243,8 @@
      "headlineLang": "es",
      "headlineEs": "Muere atropellada una mujer que deambulaba por la autopista de Llucmajor",
      "headlineEn": null,
-     "summaryEs": "Como consecuencia del siniestro, se produjo también un alcance múltiple en el que se vieron involucrados varios vehículos",
-     "summaryEsSource": "La Vanguardia",
+     "summaryEs": "También se produjo un choque en cadena con otros tres vehículos; la Guardia Civil intenta esclarecer lo ocurrido",
+     "summaryEsSource": "El Confidencial",
      "summaryEn": null,
      "summaryEnSource": null,
      "outlets": 2,
@@ -23089,6 +23266,13 @@
        "publishedAt": "2026-12-27T08:40:00Z"
       },
       {
+       "source": "El Confidencial",
+       "lang": "es",
+       "title": "Muere atropellada una mujer que deambulaba por la autopista de Llucmajor (Palma)",
+       "url": "https://www.elconfidencial.com/espana/2026-12-27/mujer-atropellada-autopista-llucmajor-1tna-1tps_4494400/",
+       "publishedAt": "2026-12-27T08:50:00Z"
+      },
+      {
        "source": "La Vanguardia",
        "lang": "es",
        "title": "Muere atropellada una mujer que deambulaba por la autopista de Llucmajor",
@@ -23104,59 +23288,8 @@
      ],
      "id": "posibles-23",
      "lastArticle": "2026-12-27T09:05:28Z",
-     "fresh": "nuevo",
-     "firstShown": "2026-12-27T12:24:21Z",
-     "stale": false
-    },
-    {
-     "headline": "El Niño deja 13 muertos por calor extremo en Bolivia y obliga a evacuar una localidad en Paraguay",
-     "headlineLang": "es",
-     "headlineEs": "El Niño deja 13 muertos por calor extremo en Bolivia y obliga a evacuar una localidad en Paraguay",
-     "headlineEn": null,
-     "summaryEs": "El fenómeno climático ha causado más de 200 fallecidos en Latinoamérica y miles de desplazados, con efectos desiguales que van desde las lluvias torrenciales hasta las sequías y las temperaturas récord.",
-     "summaryEsSource": "Euronews Español",
-     "summaryEn": null,
-     "summaryEnSource": null,
-     "outlets": 2,
-     "outletNames": [
-      "Euronews",
-      "La Nación (Argentina)"
-     ],
-     "languages": [
-      "es"
-     ],
-     "firstSeen": "2026-12-27T01:45:03Z",
-     "lastSeen": "2026-12-27T08:28:41Z",
-     "sources": [
-      {
-       "source": "La Nación (Argentina)",
-       "lang": "es",
-       "title": "Calor extremo en Bolivia: ya son 13 los muertos por las altas temperaturas vinculadas a El Niño",
-       "url": "https://www.lanacion.com.ar/el-mundo/calor-extremo-en-bolivia-ya-son-13-los-muertos-por-las-altas-temperaturas-vinculadas-a-el-nino-nid26122026/",
-       "publishedAt": "2026-12-27T01:45:03Z"
-      },
-      {
-       "source": "Euronews Español",
-       "lang": "es",
-       "title": "El Niño deja 13 muertos por calor extremo en Bolivia y obliga a evacuar una localidad en Paraguay",
-       "url": "https://es.euronews.com/2026/12/27/el-nino-deja-13-muertos-por-calor-extremo-en-bolivia-y-obliga-a-evacuar-una-localidad-en-p",
-       "publishedAt": "2026-12-27T08:28:41Z"
-      }
-     ],
-     "chips": [
-      {
-       "id": "sudamerica",
-       "label": "Sudamérica"
-      },
-      {
-       "id": "sucesos",
-       "label": "Sucesos"
-      }
-     ],
-     "id": "posibles-24",
-     "lastArticle": "2026-12-27T08:28:41Z",
      "fresh": "sigue",
-     "firstShown": "2026-12-27T09:17:56Z",
+     "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
     {
@@ -23200,7 +23333,7 @@
        "label": "Política"
       }
      ],
-     "id": "posibles-25",
+     "id": "posibles-24",
      "lastArticle": "2026-12-27T08:25:42Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T09:17:56Z",
@@ -23247,7 +23380,7 @@
        "label": "Asia"
       }
      ],
-     "id": "posibles-26",
+     "id": "posibles-25",
      "lastArticle": "2026-12-27T08:22:00Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T09:17:56Z",
@@ -23297,7 +23430,7 @@
        "label": "Australia y Oceanía"
       }
      ],
-     "id": "posibles-27",
+     "id": "posibles-26",
      "lastArticle": "2026-12-27T08:10:22Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T09:17:56Z",
@@ -23347,7 +23480,7 @@
        "label": "Australia y Oceanía"
       }
      ],
-     "id": "posibles-28",
+     "id": "posibles-27",
      "lastArticle": "2026-12-27T08:09:03Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T09:17:56Z",
@@ -23374,7 +23507,7 @@
       "en"
      ],
      "firstSeen": "2026-12-27T02:36:53Z",
-     "lastSeen": "2026-12-27T07:33:24Z",
+     "lastSeen": "2026-12-27T08:05:41Z",
      "sources": [
       {
        "source": "Dawn",
@@ -23388,7 +23521,7 @@
        "lang": "en",
        "title": "Pakistan acted as backchannel between U.S., Taliban in case of missing Afghan-American: report",
        "url": "https://www.thehindu.com/news/international/pakistan-acted-as-backchannel-between-us-taliban-in-case-of-missing-afghan-american/article71861460.ece",
-       "publishedAt": "2026-12-27T07:33:24Z"
+       "publishedAt": "2026-12-27T08:05:41Z"
       }
      ],
      "chips": [
@@ -23397,8 +23530,8 @@
        "label": "Asia"
       }
      ],
-     "id": "posibles-29",
-     "lastArticle": "2026-12-27T07:33:24Z",
+     "id": "posibles-28",
+     "lastArticle": "2026-12-27T08:05:41Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T09:17:56Z",
      "stale": false
@@ -23451,9 +23584,9 @@
        "label": "Latinoamérica"
       }
      ],
-     "id": "posibles-30",
+     "id": "posibles-29",
      "lastArticle": "2026-12-27T06:18:25Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -23498,7 +23631,7 @@
        "label": "Australia y Oceanía"
       }
      ],
-     "id": "posibles-31",
+     "id": "posibles-30",
      "lastArticle": "2026-12-27T05:53:14Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T09:17:56Z",
@@ -23545,7 +23678,7 @@
        "label": "Sudamérica"
       }
      ],
-     "id": "posibles-32",
+     "id": "posibles-31",
      "lastArticle": "2026-12-27T05:32:27Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T06:18:36Z",
@@ -23596,7 +23729,7 @@
        "label": "Criptomonedas"
       }
      ],
-     "id": "posibles-33",
+     "id": "posibles-32",
      "lastArticle": "2026-12-27T05:05:50Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T06:18:36Z",
@@ -23650,7 +23783,7 @@
        "label": "Mundo"
       }
      ],
-     "id": "posibles-34",
+     "id": "posibles-33",
      "lastArticle": "2026-12-27T04:39:10Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T06:18:36Z",
@@ -23697,7 +23830,7 @@
        "label": "Sudamérica"
       }
      ],
-     "id": "posibles-35",
+     "id": "posibles-34",
      "lastArticle": "2026-12-27T04:13:36Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T06:18:36Z",
@@ -23751,7 +23884,7 @@
        "label": "Centroamérica"
       }
      ],
-     "id": "posibles-36",
+     "id": "posibles-35",
      "lastArticle": "2026-12-27T03:41:35Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T03:53:18Z",
@@ -23798,7 +23931,7 @@
        "label": "Australia y Oceanía"
       }
      ],
-     "id": "posibles-37",
+     "id": "posibles-36",
      "lastArticle": "2026-12-27T03:18:07Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T09:17:56Z",
@@ -23845,7 +23978,7 @@
        "label": "Europa"
       }
      ],
-     "id": "posibles-38",
+     "id": "posibles-37",
      "lastArticle": "2026-12-27T02:54:26Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T06:18:36Z",
@@ -23892,7 +24025,7 @@
        "label": "Costa Rica"
       }
      ],
-     "id": "posibles-39",
+     "id": "posibles-38",
      "lastArticle": "2026-12-27T02:46:24Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T03:25:30Z",
@@ -23939,7 +24072,7 @@
        "label": "Sudamérica"
       }
      ],
-     "id": "posibles-40",
+     "id": "posibles-39",
      "lastArticle": "2026-12-27T02:32:00Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T03:25:30Z",
@@ -23989,7 +24122,7 @@
        "label": "Latinoamérica"
       }
      ],
-     "id": "posibles-41",
+     "id": "posibles-40",
      "lastArticle": "2026-12-27T02:02:15Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T06:18:36Z",
@@ -24036,7 +24169,7 @@
        "label": "Centroamérica"
       }
      ],
-     "id": "posibles-42",
+     "id": "posibles-41",
      "lastArticle": "2026-12-27T02:00:27Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T09:17:56Z",
@@ -24083,9 +24216,9 @@
        "label": "Sudamérica"
       }
      ],
-     "id": "posibles-43",
+     "id": "posibles-42",
      "lastArticle": "2026-12-27T01:52:00Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -24130,11 +24263,61 @@
        "label": "Centroamérica"
       }
      ],
-     "id": "posibles-44",
+     "id": "posibles-43",
      "lastArticle": "2026-12-27T01:50:44Z",
      "fresh": "sigue",
      "firstShown": "2026-12-27T09:17:56Z",
      "stale": false
+    },
+    {
+     "headline": "Delcy Rodríguez anuncia la entrega de 3.355 viviendas para afectados por los terremotos",
+     "headlineLang": "es",
+     "headlineEs": "Delcy Rodríguez anuncia la entrega de 3.355 viviendas para afectados por los terremotos",
+     "headlineEn": null,
+     "summaryEs": "*** Rodríguez ha prometido entregar 4.000 nuevas casas antes de que finalice el año. Autoridades de Venezuela entregaron este sábado en seis regiones las primeras de 3.355 nuevas viviendas que serán adjudicadas estos próximos días a afectados por el devastador doble terremoto del pasado 24 de junio, según informó la presidenta interina venezolana, Delcy Rodríguez. […] La entrada Delcy Rodríguez…",
+     "summaryEsSource": "Hondudiario",
+     "summaryEn": null,
+     "summaryEnSource": null,
+     "outlets": 2,
+     "outletNames": [
+      "El Nacional (Venezuela)",
+      "Hondudiario"
+     ],
+     "languages": [
+      "es"
+     ],
+     "firstSeen": "2026-12-26T22:17:15Z",
+     "lastSeen": "2026-12-27T01:37:03Z",
+     "sources": [
+      {
+       "source": "El Nacional (Venezuela)",
+       "lang": "es",
+       "title": "Delcy Rodríguez aseguró que entregará en próximos días 3.355 viviendas a damnificados por los terremotos",
+       "url": "https://www.elnacional.com/2026/12/delcy-rodriguez-aseguro-que-entregara-en-proximos-dias-3-355-viviendas-a-damnificados-por-los-terremotos/",
+       "publishedAt": "2026-12-26T22:17:15Z"
+      },
+      {
+       "source": "Hondudiario",
+       "lang": "es",
+       "title": "Delcy Rodríguez anuncia la entrega de 3.355 viviendas para afectados por los terremotos",
+       "url": "https://www.hondudiario.com/2026/12/26/delcy-rodriguez-anuncia-la-entrega-de-3-355-viviendas-para-afectados-por-los-terremotos/",
+       "publishedAt": "2026-12-27T01:37:03Z"
+      }
+     ],
+     "chips": [
+      {
+       "id": "sudamerica",
+       "label": "Sudamérica"
+      }
+     ],
+     "id": "posibles-44",
+     "lastArticle": "2026-12-27T01:37:03Z",
+     "fresh": "nuevo",
+     "firstShown": "2026-12-27T12:30:44Z",
+     "stale": false,
+     "narrKind": "extracto",
+     "narrEs": "Hondudiario informa: Autoridades de Venezuela entregaron este sábado en seis regiones las primeras de 3.355 nuevas viviendas que serán adjudicadas estos próximos días a afectados por el devastador doble terremoto del pasado 24 de junio, según informó la presidenta interina venezolana, Delcy Rodríguez. De acuerdo con El Nacional (Venezuela), la mandataria encargada dijo que la adjudicación se realizará entre este sábado y la primera semana de enero.",
+     "narrNEs": 2
     },
     {
      "headline": "‘Andy’ López Beltrán podrá seguir con recorridos en Tabasco: Tribunal Electoral rechaza suspender sus giras",
@@ -24609,7 +24792,7 @@
      ],
      "id": "posibles-54",
      "lastArticle": "2026-12-26T17:24:42Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": false
     },
@@ -24704,7 +24887,7 @@
      ],
      "id": "posibles-56",
      "lastArticle": "2026-12-25T19:16:00Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": true
     },
@@ -24752,7 +24935,7 @@
      ],
      "id": "posibles-57",
      "lastArticle": "2026-12-25T16:27:26Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": true
     },
@@ -24897,7 +25080,7 @@
      ],
      "id": "posibles-60",
      "lastArticle": "2026-12-23T16:30:00Z",
-     "fresh": "nuevo",
+     "fresh": "sigue",
      "firstShown": "2026-12-27T12:24:21Z",
      "stale": true
     }
@@ -24906,8 +25089,8 @@
  ],
  "freshness": {
   "buenas": {
-   "total": 18,
-   "nuevo": 1,
+   "total": 17,
+   "nuevo": 0,
    "sigue": 17,
    "anteriores": 14
   },
@@ -24925,8 +25108,8 @@
   },
   "cripto": {
    "total": 2,
-   "nuevo": 1,
-   "sigue": 1,
+   "nuevo": 0,
+   "sigue": 2,
    "anteriores": 0
   },
   "deportes": {
@@ -24937,8 +25120,8 @@
   },
   "politica": {
    "total": 14,
-   "nuevo": 3,
-   "sigue": 11,
+   "nuevo": 0,
+   "sigue": 14,
    "anteriores": 0
   },
   "ciencias": {
@@ -24948,27 +25131,27 @@
    "anteriores": 2
   },
   "mundo": {
-   "total": 71,
-   "nuevo": 8,
-   "sigue": 63,
+   "total": 73,
+   "nuevo": 1,
+   "sigue": 72,
    "anteriores": 7
   },
   "sucesos": {
-   "total": 25,
-   "nuevo": 6,
-   "sigue": 19,
+   "total": 26,
+   "nuevo": 1,
+   "sigue": 25,
    "anteriores": 2
   },
   "guerras": {
    "total": 19,
-   "nuevo": 1,
-   "sigue": 18,
+   "nuevo": 0,
+   "sigue": 19,
    "anteriores": 3
   },
   "posibles": {
    "total": 60,
-   "nuevo": 23,
-   "sigue": 37,
+   "nuevo": 2,
+   "sigue": 58,
    "anteriores": 5
   }
  },
@@ -24980,7 +25163,7 @@
    "url": "https://feeds.bbci.co.uk/news/rss.xml",
    "itemsInFeed": 29,
    "kept": 12,
-   "newest": "2026-12-27T12:01:12Z"
+   "newest": "2026-12-27T12:29:32Z"
   },
   {
    "id": "bbc-world",
@@ -25159,7 +25342,7 @@
    "lang": "es",
    "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
    "itemsInFeed": 48,
-   "kept": 34,
+   "kept": 33,
    "newest": "2026-12-27T10:35:17Z"
   },
   {
@@ -25177,8 +25360,8 @@
    "lang": "es",
    "url": "https://e00-elmundo.uecdn.es/elmundo/rss/economia.xml",
    "itemsInFeed": 57,
-   "kept": 12,
-   "newest": "2026-12-27T09:44:44Z"
+   "kept": 13,
+   "newest": "2026-12-27T12:23:20Z"
   },
   {
    "id": "elmundo-ciencia",
@@ -25474,8 +25657,8 @@
    "lang": "en",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "itemsInFeed": 25,
-   "kept": 11,
-   "newest": "2026-12-27T11:24:35Z"
+   "kept": 12,
+   "newest": "2026-12-27T12:13:07Z"
   },
   {
    "id": "cbs-world",
@@ -25682,7 +25865,7 @@
    "url": "https://www.abc.es/rss/2.0/portada/",
    "itemsInFeed": 25,
    "kept": 16,
-   "newest": "2026-12-27T12:03:07Z"
+   "newest": "2026-12-27T12:19:10Z"
   },
   {
    "id": "lavanguardia",
@@ -25708,7 +25891,7 @@
    "lang": "es",
    "url": "https://www.20minutos.es/rss/",
    "itemsInFeed": 182,
-   "kept": 102,
+   "kept": 103,
    "newest": "2026-12-27T12:19:38Z"
   },
   {
@@ -25718,7 +25901,7 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "itemsInFeed": 100,
    "kept": 25,
-   "newest": "2026-12-27T12:20:01Z"
+   "newest": "2026-12-27T12:27:19Z"
   },
   {
    "id": "infobae-america",
@@ -25752,9 +25935,9 @@
    "source": "La Nación (Argentina)",
    "lang": "es",
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml",
-   "itemsInFeed": 89,
-   "kept": 49,
-   "newest": "2026-12-27T12:18:38Z"
+   "itemsInFeed": 96,
+   "kept": 59,
+   "newest": "2026-12-27T12:22:40Z"
   },
   {
    "id": "eltiempo-mundo",
@@ -25781,7 +25964,7 @@
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
    "itemsInFeed": 100,
    "kept": 47,
-   "newest": "2026-12-27T12:20:50Z"
+   "newest": "2026-12-27T12:22:35Z"
   },
   {
    "id": "nacion-cr",
@@ -25797,8 +25980,8 @@
    "source": "El Financiero (Costa Rica)",
    "lang": "es",
    "url": "https://www.elfinancierocr.com/arc/outboundfeeds/rss/?outputType=xml",
-   "itemsInFeed": 9,
-   "kept": 9,
+   "itemsInFeed": 8,
+   "kept": 8,
    "newest": "2026-12-27T02:52:16Z"
   },
   {
@@ -25942,7 +26125,7 @@
    "lang": "es",
    "url": "https://www.abc.es/rss/2.0/espana/",
    "itemsInFeed": 25,
-   "kept": 22,
+   "kept": 21,
    "newest": "2026-12-27T12:13:19Z"
   },
   {
@@ -25977,9 +26160,9 @@
    "source": "elDiario.es",
    "lang": "es",
    "url": "https://www.eldiario.es/rss/",
-   "itemsInFeed": 100,
-   "kept": 50,
-   "newest": "2026-12-27T12:00:03Z"
+   "itemsInFeed": 101,
+   "kept": 52,
+   "newest": "2026-12-27T12:21:56Z"
   },
   {
    "id": "20minutos-nac",
@@ -26599,13 +26782,13 @@
    [
     "descartada",
     "9gag",
-    "One of Russia’s bot networks posing as Finns stopped operating after OpenAI banned it",
+    "Asians in New York are still under attack. He puts his hands in his face three times, but he doesn't back down one inch.",
     ""
    ],
    [
     "descartada",
     "9gag",
-    "Asians in New York are still under attack. He puts his hands in his face three times, but he doesn't back down one inch.",
+    "One of Russia’s bot networks posing as Finns stopped operating after OpenAI banned it",
     ""
    ],
    [
@@ -26635,7 +26818,7 @@
    [
     "descartada",
     "9gag",
-    "Protests against Paris after the French Interior Minister invited Taliban to talks, while continued human rights abuses ",
+    "Carved a guitar pendant ! 4 months whiddlin experience.",
     ""
    ]
   ],
@@ -26663,8 +26846,8 @@
    "¡Honor en vida! El artista Bobby Cruz recibió escultura y máxima distinción en la Feria de Cali",
    "El año que llevó a otro gallego a Moncloa, a SAIC a Ferrol y a Candia a la alcaldía de Lugo"
   ],
-  "candidates": 20,
-  "fromGeneralFeeds": 2,
+  "candidates": 19,
+  "fromGeneralFeeds": 1,
   "rejected": {
    "negativo": 20,
    "formato": 26,
@@ -26737,12 +26920,12 @@
     },
     {
      "sub": "9gag",
-     "title": "One of Russia’s bot networks posing as Finns stopped operating after OpenAI banned it",
+     "title": "Asians in New York are still under attack. He puts his hands in his face three times, but he doesn't back down one inch.",
      "link": ""
     },
     {
      "sub": "9gag",
-     "title": "Asians in New York are still under attack. He puts his hands in his face three times, but he doesn't back down one inch.",
+     "title": "One of Russia’s bot networks posing as Finns stopped operating after OpenAI banned it",
      "link": ""
     },
     {
@@ -26767,7 +26950,7 @@
     },
     {
      "sub": "9gag",
-     "title": "Protests against Paris after the French Interior Minister invited Taliban to talks, while continued human rights abuses ensue under Taliban ",
+     "title": "Carved a guitar pendant ! 4 months whiddlin experience.",
      "link": ""
     }
    ]
@@ -26777,7 +26960,7 @@
    "ciencia": 0,
    "ambiente": 3,
    "social": 0,
-   "acciones": 6,
+   "acciones": 5,
    "comunidad": 0,
    "deportes": 0
   },
@@ -26790,9 +26973,9 @@
    "comunidad": 0,
    "deportes": 2
   },
-  "globalCount": 14,
+  "globalCount": 13,
   "crCount": 4,
-  "allStoriesBeforeCap": 19,
+  "allStoriesBeforeCap": 18,
   "cr": {
    "status": [
     [
@@ -26822,7 +27005,7 @@
     [
      "cr-crhoy",
      false,
-     130,
+     128,
      null
     ],
     [
@@ -26834,13 +27017,13 @@
     [
      "cr-repretel",
      true,
-     14,
+     15,
      null
     ],
     [
      "cr-ameliarueda",
      true,
-     18,
+     19,
      null
     ],
     [
@@ -26906,7 +27089,7 @@
     [
      "cr-larepublica",
      true,
-     35,
+     41,
      null
     ],
     [
@@ -26936,8 +27119,8 @@
     [
      "crq-teletica-teletica",
      true,
-     40,
-     null
+     0,
+     "HTTPError / ParseError"
     ],
     [
      "crq-repretel-repretel",
@@ -26966,7 +27149,7 @@
     [
      "crq-delfino-delfino",
      true,
-     65,
+     62,
      null
     ],
     [
@@ -26979,7 +27162,7 @@
      "crq-amprensa-amprensa",
      true,
      0,
-     null
+     "HTTPError / ParseError"
     ],
     [
      "crq-trivision-trivisioncr",
@@ -27021,10 +27204,10 @@
    "kept": 5,
    "rejected": {
     "agenda/evento": 10,
-    "sin señal positiva": 156,
-    "deporte (no es triunfo)": 119,
-    "sin ángulo tico": 421,
-    "negativo": 60
+    "sin señal positiva": 159,
+    "deporte (no es triunfo)": 118,
+    "sin ángulo tico": 409,
+    "negativo": 57
    }
   },
   "crStoriesBeforeCap": 4
@@ -27219,7 +27402,7 @@
     "source": "U.Today",
     "url": "https://u.today/rss",
     "itemsInFeed": 94,
-    "kept": 21
+    "kept": 20
    },
    {
     "id": "cr-coingape",
@@ -27233,7 +27416,7 @@
     "source": "NewsBTC",
     "url": "https://www.newsbtc.com/feed/",
     "itemsInFeed": 10,
-    "kept": 6
+    "kept": 7
    },
    {
     "id": "crq-reuters",
@@ -27246,7 +27429,7 @@
     "id": "crq-bloomberg",
     "source": "Bloomberg",
     "url": "gn:site:bloomberg.com (bitcoin OR crypto OR stablecoin OR ethereum)",
-    "itemsInFeed": 100,
+    "itemsInFeed": 92,
     "kept": 0
    },
    {
@@ -27260,7 +27443,7 @@
     "id": "crq-wsj",
     "source": "The Wall Street Journal",
     "url": "gn:site:wsj.com (bitcoin OR crypto OR stablecoin OR ethereum)",
-    "itemsInFeed": 49,
+    "itemsInFeed": 87,
     "kept": 2
    },
    {
@@ -27282,13 +27465,13 @@
     "source": "Yahoo Finanzas",
     "url": "gn:site:finance.yahoo.com (bitcoin OR crypto OR stablecoin OR ethereum)",
     "itemsInFeed": 100,
-    "kept": 58
+    "kept": 60
    },
    {
     "id": "crq-theblock",
     "source": "The Block",
     "url": "gn:site:theblock.co",
-    "itemsInFeed": 19,
+    "itemsInFeed": 20,
     "kept": 2
    },
    {
@@ -27427,15 +27610,15 @@
     "error": "Feed vacío"
    }
   ],
-  "itemsGathered": 190,
+  "itemsGathered": 192,
   "fromGeneralFeeds": 1,
   "rejected": {
    "sección no noticiosa": 3,
-   "predicción/promo/formato": 9
+   "predicción/promo/formato": 10
   },
-  "clusters": 142,
+  "clusters": 145,
   "groupsByOutletCount": {
-   "0": 78,
+   "0": 81,
    "1": 61,
    "2": 1,
    "3": 1,
@@ -27445,11 +27628,11 @@
  },
  "topics": {
   "finanzas": {
-   "itemsGathered": 416,
-   "fromGeneralFeeds": 188,
+   "itemsGathered": 415,
+   "fromGeneralFeeds": 187,
    "rejected": {
-    "consejo/promo/formato": 43,
-    "guerra/suceso": 76,
+    "consejo/promo/formato": 42,
+    "guerra/suceso": 75,
     "sección no noticiosa": 2,
     "presupuesto público (política)": 1
    },
@@ -27530,7 +27713,7 @@
      "id": "finq-reuters-markets",
      "source": "Reuters",
      "itemsInFeed": 100,
-     "kept": 96
+     "kept": 97
     },
     {
      "id": "finq-ap",
@@ -27542,7 +27725,7 @@
      "id": "finq-wsj",
      "source": "The Wall Street Journal",
      "itemsInFeed": 100,
-     "kept": 17
+     "kept": 16
     },
     {
      "id": "finq-barrons",
@@ -27571,7 +27754,7 @@
     {
      "id": "finq-larepublica",
      "source": "La República (CR)",
-     "itemsInFeed": 16,
+     "itemsInFeed": 14,
      "kept": 6
     },
     {
@@ -27595,27 +27778,27 @@
     {
      "id": "finq-elfinanciero",
      "source": "El Financiero (Costa Rica)",
-     "itemsInFeed": 14,
+     "itemsInFeed": 13,
      "kept": 0
     }
    ],
    "feedsFailed": [],
    "groupsByOutletCount": {
-    "0": 47,
-    "1": 330,
+    "0": 46,
+    "1": 332,
     "2": 2,
     "3": 1
    },
    "stories": 1,
    "candidates": 2,
-   "merges": 11,
+   "merges": 9,
    "before": {
     "stories": 1,
     "candidates": 3
    }
   },
   "ciencias": {
-   "itemsGathered": 469,
+   "itemsGathered": 468,
    "fromGeneralFeeds": 82,
    "rejected": {
     "consejo/promo/formato": 36,
@@ -27746,8 +27929,8 @@
     {
      "id": "sciq-newscientist",
      "source": "New Scientist",
-     "itemsInFeed": 49,
-     "kept": 25
+     "itemsInFeed": 45,
+     "kept": 24
     },
     {
      "id": "sciq-natgeo",
@@ -27770,7 +27953,7 @@
     {
      "id": "sciq-sinc",
      "source": "SINC",
-     "itemsInFeed": 11,
+     "itemsInFeed": 12,
      "kept": 7
     },
     {
@@ -27802,7 +27985,7 @@
    ],
    "groupsByOutletCount": {
     "0": 159,
-    "1": 238,
+    "1": 237,
     "2": 6,
     "4": 1,
     "6": 1
@@ -27887,7 +28070,7 @@
     "url": "https://crhoy.com/sitemaps/sitemap-news.xml",
     "method": "directo",
     "itemsInFeed": 128,
-    "kept": 77
+    "kept": 76
    },
    {
     "id": "cr-teletica",
@@ -28147,7 +28330,7 @@
     "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/mexico/",
     "method": "directo",
     "itemsInFeed": 100,
-    "kept": 83
+    "kept": 85
    },
    {
     "id": "la-diariolibre",
@@ -28326,8 +28509,8 @@
     "region": "europa",
     "url": "https://www.rte.ie/feeds/rss/?index=/news/",
     "method": "directo",
-    "itemsInFeed": 51,
-    "kept": 33
+    "itemsInFeed": 52,
+    "kept": 34
    },
    {
     "id": "eu-thelocal",
@@ -28407,7 +28590,7 @@
     "url": "https://www.thehindu.com/news/international/feeder/default.rss",
     "method": "directo",
     "itemsInFeed": 60,
-    "kept": 51
+    "kept": 52
    },
    {
     "id": "as-thehindu-nat",
@@ -28467,7 +28650,7 @@
     "url": "https://feeds.feedburner.com/ndtvnews-world-news",
     "method": "directo",
     "itemsInFeed": 20,
-    "kept": 19
+    "kept": 20
    },
    {
     "id": "as-bangkokpost",
@@ -28577,7 +28760,7 @@
     "url": "https://www.citizen.co.za/feed/",
     "method": "directo",
     "itemsInFeed": 75,
-    "kept": 45
+    "kept": 44
    },
    {
     "id": "af-nation-ke",
@@ -28900,8 +29083,8 @@
     "error": "Funcionan pero no están en español ni inglés (no se pueden agrupar)"
    }
   ],
-  "itemsGathered": 3514,
-  "clusters": 2676,
+  "itemsGathered": 3529,
+  "clusters": 2685,
   "merges": [
    {
     "a": [
@@ -28912,7 +29095,7 @@
      "Sábado de final: Todos los detalles del juego entre Cartaginés y Alajuelense",
      "¡Hoy hay finalista! Siga aquí todos los detalles del juego entre Cartaginés y Alajuelense"
     ],
-    "cos": 0.45,
+    "cos": 0.46,
     "anchor": true,
     "shared": 3
    },
@@ -28954,19 +29137,6 @@
     "cos": 0.43,
     "anchor": true,
     "shared": 2
-   },
-   {
-    "a": [
-     "Serbians vote in presidential election overshadowed by a deadly factory blast",
-     "Serbians go to the polls for presidential election"
-    ],
-    "b": [
-     "Serbia celebra elecciones presidenciales tras la explosión en Baric y en medio de la ola de cambio",
-     "Serbia celebra elecciones presidenciales marcadas por el movimiento estudiantil y la reciente tragedia en Baric"
-    ],
-    "cos": 0.41,
-    "anchor": false,
-    "shared": 4
    },
    {
     "a": [
@@ -29035,8 +29205,8 @@
    },
    {
     "a": [
-     "Díaz-Canel asegura que no habrá “rendición, ni sorpresas” en Cuba tras amenazas de EE.UU.",
-     "Díaz-Canel asegura que no habrá \"rendición, ni sorpresas\" en Cuba tras las amenazas de EEUU"
+     "Canel asegura que no habrá \"rendición, ni sorpresas\" en Cuba tras amenazas",
+     "Díaz-Canel asegura que no habrá «rendición, ni sorpresas» en Cuba tras amenazas de EEUU"
     ],
     "b": [
      "“Cuba no desea la confrontación”: Miguel Díaz-Canel abre la puerta a acuerdos con EE. UU. sin ceder soberanía",
@@ -29049,10 +29219,10 @@
   ],
   "perRegion": {
    "costarica": 8,
-   "centroamerica": 2,
+   "centroamerica": 3,
    "latam": 14,
    "sudamerica": 4,
-   "europa": 14,
+   "europa": 15,
    "asia": 23,
    "africa": 7,
    "oceania": 1
@@ -29078,7 +29248,7 @@
    "oceania": 6
   },
   "topicAdds": {
-   "sucesos": 14,
+   "sucesos": 15,
    "finanzas": 1,
    "politica": 7,
    "guerras": 7
@@ -29126,23 +29296,23 @@
   }
  ],
  "possible": {
-  "candidates": 144,
-  "afterDedupe": 119,
+  "candidates": 140,
+  "afterDedupe": 116,
   "shown": 60,
   "byOutlets": {
    "2": 60
   },
   "byChip": {
+   "europa": 7,
    "sudamerica": 8,
    "asia": 8,
-   "europa": 6,
    "politica": 6,
    "costarica": 4,
    "mundo": 3,
-   "latam": 7,
+   "latam": 6,
    "oceania": 7,
    "africa": 3,
-   "sucesos": 4,
+   "sucesos": 3,
    "cripto": 1,
    "centroamerica": 3,
    "finanzas": 2,
@@ -29152,8 +29322,8 @@
  "narration": {
   "host": "api.x.ai",
   "model": "grok-4.20-0309-non-reasoning",
-  "stories": 221,
-  "unique": 171,
+  "stories": 223,
+  "unique": 172,
   "ia": 0,
   "cached": 0,
   "reused": 0,
@@ -29162,11 +29332,11 @@
   "failed": 0,
   "skippedThin": 0,
   "overCap": 0,
-  "extracts": 84,
+  "extracts": 87,
   "keyPresent": false,
   "tokensIn": 0,
   "tokensOut": 0,
-  "seconds": 0.3,
+  "seconds": 0.2,
   "cacheEntries": 0,
   "costUSD": 0.0
  }
